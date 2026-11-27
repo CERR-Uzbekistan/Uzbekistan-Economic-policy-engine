@@ -1,6 +1,6 @@
 {
   "schema_version": "knowledge-hub-reform-tracker.v1",
-  "generated_at": "2026-11-26T11:21:54.951Z",
+  "generated_at": "2026-11-27T11:15:12.239Z",
   "generated_by": "scripts/knowledge-hub/generate-source-fetch-artifact.mjs",
   "extraction_mode": "configured-source-fetch",
   "extraction_mode_label": "Configured source fetch",
@@ -303,11 +303,12 @@
       "url": "https://lex.uz/uz/search/official?lang=4&pub_date=month",
       "parser": "lexuz-official-search",
       "fetch_url": "https://lex.uz/uz/search/official?lang=4&pub_date=month",
-      "ok": true,
-      "candidate_count": 10,
-      "excluded_count": 2,
-      "link_invalid_count": 2,
-      "fetched_at": "2026-11-26T11:21:54.951Z"
+      "ok": false,
+      "candidate_count": 0,
+      "excluded_count": 0,
+      "link_invalid_count": 0,
+      "fetched_at": "2026-11-27T11:15:12.239Z",
+      "error": "TypeError: fetch failed"
     },
     {
       "id": "president-reform-news",
@@ -315,11 +316,12 @@
       "url": "https://president.uz/en/lists/news",
       "parser": "president-uz-list",
       "fetch_url": "https://president.uz/en/lists/news",
-      "ok": true,
-      "candidate_count": 2,
-      "excluded_count": 10,
-      "link_invalid_count": 2,
-      "fetched_at": "2026-11-26T11:21:54.951Z"
+      "ok": false,
+      "candidate_count": 0,
+      "excluded_count": 0,
+      "link_invalid_count": 0,
+      "fetched_at": "2026-11-27T11:15:12.239Z",
+      "error": "TypeError: fetch failed"
     },
     {
       "id": "president-healthcare-reform-detail",
@@ -331,7 +333,7 @@
       "candidate_count": 1,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-11-26T11:21:54.951Z"
+      "fetched_at": "2026-11-27T11:15:12.239Z"
     },
     {
       "id": "gov-housing-urbanization-detail",
@@ -343,7 +345,7 @@
       "candidate_count": 1,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-11-26T11:21:54.951Z"
+      "fetched_at": "2026-11-27T11:15:12.239Z"
     },
     {
       "id": "gov-agriculture-subsidy-detail",
@@ -355,7 +357,7 @@
       "candidate_count": 1,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-11-26T11:21:54.951Z"
+      "fetched_at": "2026-11-27T11:15:12.239Z"
     },
     {
       "id": "gov-portal-reform-news",
@@ -367,7 +369,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-11-26T11:21:54.951Z"
+      "fetched_at": "2026-11-27T11:15:12.239Z"
     },
     {
       "id": "cbu-policy-news",
@@ -379,7 +381,7 @@
       "candidate_count": 0,
       "excluded_count": 375,
       "link_invalid_count": 0,
-      "fetched_at": "2026-11-26T11:21:54.951Z"
+      "fetched_at": "2026-11-27T11:15:12.239Z"
     },
     {
       "id": "customs-committee-news",
@@ -391,7 +393,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-11-26T11:21:54.951Z"
+      "fetched_at": "2026-11-27T11:15:12.239Z"
     },
     {
       "id": "mef-policy-news",
@@ -403,7 +405,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-11-26T11:21:54.951Z",
+      "fetched_at": "2026-11-27T11:15:12.239Z",
       "error": "TypeError: fetch failed"
     },
     {
@@ -416,7 +418,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-11-26T11:21:54.951Z"
+      "fetched_at": "2026-11-27T11:15:12.239Z"
     },
     {
       "id": "energy-ministry-news",
@@ -428,7 +430,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-11-26T11:21:54.951Z",
+      "fetched_at": "2026-11-27T11:15:12.239Z",
       "error": "TypeError: fetch failed"
     },
     {
@@ -441,7 +443,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-11-26T11:21:54.951Z",
+      "fetched_at": "2026-11-27T11:15:12.239Z",
       "error": "TypeError: fetch failed"
     },
     {
@@ -454,7 +456,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-11-26T11:21:54.951Z",
+      "fetched_at": "2026-11-27T11:15:12.239Z",
       "error": "TypeError: fetch failed"
     }
   ],
@@ -743,8 +745,7 @@
               "uz": "Ўзбекистон ва Россия Президентлари мамлакатимизда АЭСнинг биринчи энергия блоки қурилишига старт бердилар"
             },
             "summary": {
-              "en": "Included by Adopted policy measure, Structural implementation program with hard reform signal(s): adopted_measure, named_implementation_update; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "Отдельно поблагодарил специалистов Узбекистана и России, принимающих участие в создании первой атомной электростанции в нашей стране за совместную работу и высокий профессионализм."
+              "en": "Included by Adopted policy measure, Structural implementation program with hard reform signal(s): adopted_measure, named_implementation_update; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9282",
