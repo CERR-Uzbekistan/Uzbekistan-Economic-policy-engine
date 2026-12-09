@@ -1,6 +1,6 @@
 {
   "schema_version": "knowledge-hub-reform-tracker.v1",
-  "generated_at": "2026-12-06T10:44:41.939Z",
+  "generated_at": "2026-12-09T15:19:46.946Z",
   "generated_by": "scripts/knowledge-hub/generate-source-fetch-artifact.mjs",
   "extraction_mode": "configured-source-fetch",
   "extraction_mode_label": "Configured source fetch",
@@ -304,10 +304,10 @@
       "parser": "lexuz-official-search",
       "fetch_url": "https://lex.uz/uz/search/official?lang=4&pub_date=month",
       "ok": true,
-      "candidate_count": 11,
-      "excluded_count": 1,
+      "candidate_count": 12,
+      "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-06T10:44:41.939Z"
+      "fetched_at": "2026-12-09T15:19:46.946Z"
     },
     {
       "id": "president-reform-news",
@@ -316,10 +316,10 @@
       "parser": "president-uz-list",
       "fetch_url": "https://president.uz/en/lists/news",
       "ok": true,
-      "candidate_count": 7,
-      "excluded_count": 5,
-      "link_invalid_count": 0,
-      "fetched_at": "2026-12-06T10:44:41.939Z"
+      "candidate_count": 5,
+      "excluded_count": 7,
+      "link_invalid_count": 2,
+      "fetched_at": "2026-12-09T15:19:46.946Z"
     },
     {
       "id": "president-healthcare-reform-detail",
@@ -331,7 +331,7 @@
       "candidate_count": 1,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-06T10:44:41.939Z"
+      "fetched_at": "2026-12-09T15:19:46.946Z"
     },
     {
       "id": "gov-housing-urbanization-detail",
@@ -343,7 +343,7 @@
       "candidate_count": 1,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-06T10:44:41.939Z"
+      "fetched_at": "2026-12-09T15:19:46.946Z"
     },
     {
       "id": "gov-agriculture-subsidy-detail",
@@ -355,7 +355,7 @@
       "candidate_count": 1,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-06T10:44:41.939Z"
+      "fetched_at": "2026-12-09T15:19:46.946Z"
     },
     {
       "id": "gov-portal-reform-news",
@@ -367,7 +367,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-06T10:44:41.939Z"
+      "fetched_at": "2026-12-09T15:19:46.946Z"
     },
     {
       "id": "cbu-policy-news",
@@ -377,9 +377,9 @@
       "fetch_url": "https://cbu.uz/en/press_center/news/",
       "ok": true,
       "candidate_count": 0,
-      "excluded_count": 375,
+      "excluded_count": 376,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-06T10:44:41.939Z"
+      "fetched_at": "2026-12-09T15:19:46.946Z"
     },
     {
       "id": "customs-committee-news",
@@ -391,7 +391,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-06T10:44:41.939Z"
+      "fetched_at": "2026-12-09T15:19:46.946Z"
     },
     {
       "id": "mef-policy-news",
@@ -403,7 +403,7 @@
       "candidate_count": 1,
       "excluded_count": 11,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-06T10:44:41.939Z"
+      "fetched_at": "2026-12-09T15:19:46.946Z"
     },
     {
       "id": "tax-committee-news",
@@ -415,7 +415,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-06T10:44:41.939Z"
+      "fetched_at": "2026-12-09T15:19:46.946Z"
     },
     {
       "id": "energy-ministry-news",
@@ -423,11 +423,12 @@
       "url": "https://gov.uz/en/minenergy/news/news",
       "parser": "govuz-api",
       "fetch_url": "https://api-portal.gov.uz/authorities/news/category?code_name=news&page=1",
-      "ok": true,
+      "ok": false,
       "candidate_count": 0,
-      "excluded_count": 12,
+      "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-06T10:44:41.939Z"
+      "fetched_at": "2026-12-09T15:19:46.946Z",
+      "error": "TypeError: fetch failed"
     },
     {
       "id": "investment-trade-ministry-news",
@@ -436,10 +437,10 @@
       "parser": "govuz-api",
       "fetch_url": "https://api-portal.gov.uz/authorities/news/category?code_name=news&page=1",
       "ok": true,
-      "candidate_count": 0,
-      "excluded_count": 12,
+      "candidate_count": 1,
+      "excluded_count": 11,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-06T10:44:41.939Z"
+      "fetched_at": "2026-12-09T15:19:46.946Z"
     },
     {
       "id": "justice-ministry-news",
@@ -447,11 +448,12 @@
       "url": "https://gov.uz/en/adliya/news/news",
       "parser": "govuz-api",
       "fetch_url": "https://api-portal.gov.uz/authorities/news/category?code_name=news&page=1",
-      "ok": true,
+      "ok": false,
       "candidate_count": 0,
-      "excluded_count": 12,
+      "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-06T10:44:41.939Z"
+      "fetched_at": "2026-12-09T15:19:46.946Z",
+      "error": "TypeError: fetch failed"
     }
   ],
   "reform_packages": [
@@ -465,16 +467,18 @@
       "next_milestone": "No future milestone published in verified source",
       "next_milestone_date": "2026-12-05",
       "responsible_institutions": [
+        "National Database of Legislation of the Republic of Uzbekistan (Lex.uz)",
         "Official website of the President of the Republic of Uzbekistan"
       ],
-      "legal_basis": "Verified official source events: President of Uzbekistan Receives World Bank Leadership; To the participants of the International Development Association 21 (IDA21) Mid-Term Review.",
-      "official_basis": "Official website of the President of the Republic of Uzbekistan",
-      "short_summary": "2 official measures update monetary policy and prudential regulation rules or procedures.",
+      "legal_basis": "Verified official source events: PQ-411-сон 03.12.2026. Investitsiyaviy va infratuzilmaviy loyihalarning samaradorligini oshirishning yangi mexanizmlarini joriy etish chora-tadbirlari toʻgʻrisida; President of Uzbekistan Receives World Bank Leadership; To the participants of the International Development Association 21 (IDA21) Mid-Term Review.",
+      "official_basis": "National Database of Legislation of the Republic of Uzbekistan (Lex.uz); Official website of the President of the Republic of Uzbekistan",
+      "short_summary": "3 official measures update monetary policy and prudential regulation rules or procedures.",
       "parameters_or_amounts": [
+        "approved measures",
         "verified official measure"
       ],
       "source_confidence": "medium",
-      "why_tracked": "The package is assembled from 2 verified official source events with legal, fiscal, regulatory, parameter, or implementation evidence accepted by the intake rulebook.",
+      "why_tracked": "The package is assembled from 3 verified official source events with legal, fiscal, regulatory, parameter, or implementation evidence accepted by the intake rulebook.",
       "model_relevance": [
         "Inflation",
         "Credit conditions",
@@ -488,11 +492,16 @@
       "measure_tracks": [
         {
           "id": "monetary-prudential-parameters-measure-1",
-          "label": "verified official measure",
+          "label": "approved measures",
           "status": "source verified"
         },
         {
           "id": "monetary-prudential-parameters-measure-2",
+          "label": "verified official measure",
+          "status": "source verified"
+        },
+        {
+          "id": "monetary-prudential-parameters-measure-3",
           "label": "verified official measure",
           "status": "source verified"
         }
@@ -704,6 +713,24 @@
             "source-event-2026-11-17-3977-17-11-2026-o-zbekiston-respublikasida-banklar-tomonidan-naqd-pul"
           ],
           "confidence": "high"
+        },
+        {
+          "id": "monetary-prudential-parameters-implementation_milestone-2026-12-03",
+          "label": "implementation measure recorded",
+          "date": "2026-12-03",
+          "date_precision": "day",
+          "event_type": "implementation_milestone",
+          "responsible_institutions": [
+            "National Database of Legislation of the Republic of Uzbekistan (Lex.uz)"
+          ],
+          "evidence_type": "official_policy_announcement",
+          "source_event_ids": [
+            "source-event-2026-12-03-pq-411-03-12-2026-investitsiyaviy-va-infratuzilmaviy-loyihalarning-sa"
+          ],
+          "confidence": "medium",
+          "related_next_milestone_ids": [
+            "monetary-prudential-parameters-instructions_issued-2026-12-04"
+          ]
         },
         {
           "id": "monetary-prudential-parameters-instructions_issued-2026-12-04",
@@ -1167,6 +1194,34 @@
           }
         },
         {
+          "id": "source-event-2026-12-03-pq-411-03-12-2026-investitsiyaviy-va-infratuzilmaviy-loyihalarning-sa",
+          "title": "PQ-411-сон 03.12.2026. Investitsiyaviy va infratuzilmaviy loyihalarning samaradorligini oshirishning yangi mexanizmlarini joriy etish chora-tadbirlari toʻgʻrisida",
+          "source_institution": "National Database of Legislation of the Republic of Uzbekistan (Lex.uz)",
+          "source_url": "https://lex.uz/uz/docs/-8651832",
+          "source_published_at": "2026-12-03",
+          "evidence_type": "official_policy_announcement",
+          "event_type": "implementation_milestone",
+          "summary": "Included by Legal or regulatory change, Adopted policy measure, Structural implementation program with hard reform signal(s): legal_or_policy_instrument, adopted_measure, named_implementation_update; source evidence: legal_text, official_policy_announcement, implementation_program.",
+          "source_url_status": "verified",
+          "extracted_at": "2026-12-09T15:19:46.946Z",
+          "localized": {
+            "title": {
+              "uz": "PQ-411-сон 03.12.2026. Investitsiyaviy va infratuzilmaviy loyihalarning samaradorligini oshirishning yangi mexanizmlarini joriy etish chora-tadbirlari toʻgʻrisida"
+            },
+            "summary": {
+              "uz": "Included by Legal or regulatory change, Adopted policy measure, Structural implementation program with hard reform signal(s): legal_or_policy_instrument, adopted_measure, named_implementation_update; source evidence: legal_text, official_policy_announcement, implementation_program."
+            },
+            "source_url": {
+              "ru": "https://lex.uz/ru/docs/-8651832",
+              "uz": "https://lex.uz/uz/docs/-8651832"
+            },
+            "source_url_status": {
+              "ru": "verified",
+              "uz": "verified"
+            }
+          }
+        },
+        {
           "id": "source-event-2026-12-04-president-of-uzbekistan-receives-world-bank-leadership",
           "title": "President of Uzbekistan Receives World Bank Leadership",
           "source_institution": "Official website of the President of the Republic of Uzbekistan",
@@ -1237,7 +1292,7 @@
       ],
       "caveat": "Automatic official-source tracker entry assembled from verified source events. It is not an official legal registry and does not assert legal force beyond the cited official sources.",
       "digest": {
-        "changed": "verified official measure",
+        "changed": "approved measures",
         "applies_to": "Monetary policy and prudential regulation",
         "effective_status": "Multiple changes published (2026-12-05)",
         "document": "To the participants of the International Development Association 21 (IDA21) Mid-Term Review"
@@ -3210,6 +3265,9 @@
               "en": "Information on work completed during the 1st quarter of 2026 on the development of information systems and artificial intelligence technologies",
               "ru": "Министерство экономики и финансов Республики Узбекистан",
               "uz": "Ахборот тизимлари ва сунъий интеллект технологияларини ривожлантириш юзасидан 2026 йил 1-чораги давомида бажарилган ишлар бўйича маълумот"
+            },
+            "summary": {
+              "uz": "бўйича: Иқтисодиёт ва молия вазирлигининг тегишли функция ва вазифаларини рақамлаштиришга қаратилган 4 та устувор лойиҳа амалга оширилди. С унъий интеллект ( AI ) технологияларини жорий қилиш бўйича: Иқтисодиёт ва молия вазирлигида сунъий интеллект ташаббусларини тизимли мувофиқлаштириш ҳамда стратегик ривожлантириш мақсадида «Сунъий интеллект технологияларини жорий қилиш жараёнларини жадаллаштириш юзасидан Ишчи гуруҳ» ташкил этилди."
             },
             "source_url": {
               "en": "https://gov.uz/en/imv/news/view/164666",
@@ -8087,6 +8145,7 @@
     "This is a deterministic official-source reform package artifact.",
     "Generated from configured source URLs at artifact build time.",
     "Public packages are assembled only from source events whose official links passed validation.",
-    "The frontend loads this static JSON artifact only and does not scrape source pages in the browser."
+    "The frontend loads this static JSON artifact only and does not scrape source pages in the browser.",
+    "One or more configured sources failed during this automatic refresh; previous verified packages were carried forward when needed to avoid deleting reforms during a temporary source outage."
   ]
 }
