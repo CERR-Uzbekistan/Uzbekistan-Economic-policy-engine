@@ -1,6 +1,6 @@
 {
   "schema_version": "knowledge-hub-reform-tracker.v1",
-  "generated_at": "2026-12-12T17:12:45.800Z",
+  "generated_at": "2026-12-13T16:30:35.497Z",
   "generated_by": "scripts/knowledge-hub/generate-source-fetch-artifact.mjs",
   "extraction_mode": "configured-source-fetch",
   "extraction_mode_label": "Configured source fetch",
@@ -303,11 +303,12 @@
       "url": "https://lex.uz/uz/search/official?lang=4&pub_date=month",
       "parser": "lexuz-official-search",
       "fetch_url": "https://lex.uz/uz/search/official?lang=4&pub_date=month",
-      "ok": true,
-      "candidate_count": 11,
-      "excluded_count": 1,
-      "link_invalid_count": 1,
-      "fetched_at": "2026-12-12T17:12:45.800Z"
+      "ok": false,
+      "candidate_count": 0,
+      "excluded_count": 0,
+      "link_invalid_count": 0,
+      "fetched_at": "2026-12-13T16:30:35.497Z",
+      "error": "TypeError: fetch failed"
     },
     {
       "id": "president-reform-news",
@@ -319,7 +320,7 @@
       "candidate_count": 0,
       "excluded_count": 12,
       "link_invalid_count": 2,
-      "fetched_at": "2026-12-12T17:12:45.800Z"
+      "fetched_at": "2026-12-13T16:30:35.497Z"
     },
     {
       "id": "president-healthcare-reform-detail",
@@ -331,7 +332,7 @@
       "candidate_count": 1,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-12T17:12:45.800Z"
+      "fetched_at": "2026-12-13T16:30:35.497Z"
     },
     {
       "id": "gov-housing-urbanization-detail",
@@ -343,7 +344,7 @@
       "candidate_count": 1,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-12T17:12:45.800Z"
+      "fetched_at": "2026-12-13T16:30:35.497Z"
     },
     {
       "id": "gov-agriculture-subsidy-detail",
@@ -355,7 +356,7 @@
       "candidate_count": 1,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-12T17:12:45.800Z"
+      "fetched_at": "2026-12-13T16:30:35.497Z"
     },
     {
       "id": "gov-portal-reform-news",
@@ -367,7 +368,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-12T17:12:45.800Z"
+      "fetched_at": "2026-12-13T16:30:35.497Z"
     },
     {
       "id": "cbu-policy-news",
@@ -379,7 +380,7 @@
       "candidate_count": 0,
       "excluded_count": 376,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-12T17:12:45.800Z"
+      "fetched_at": "2026-12-13T16:30:35.497Z"
     },
     {
       "id": "customs-committee-news",
@@ -391,7 +392,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-12T17:12:45.800Z"
+      "fetched_at": "2026-12-13T16:30:35.497Z"
     },
     {
       "id": "mef-policy-news",
@@ -403,7 +404,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-12T17:12:45.800Z",
+      "fetched_at": "2026-12-13T16:30:35.497Z",
       "error": "TypeError: fetch failed"
     },
     {
@@ -416,7 +417,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-12T17:12:45.800Z"
+      "fetched_at": "2026-12-13T16:30:35.497Z"
     },
     {
       "id": "energy-ministry-news",
@@ -428,7 +429,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-12T17:12:45.800Z",
+      "fetched_at": "2026-12-13T16:30:35.497Z",
       "error": "TypeError: fetch failed"
     },
     {
@@ -441,7 +442,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-12T17:12:45.800Z",
+      "fetched_at": "2026-12-13T16:30:35.497Z",
       "error": "TypeError: fetch failed"
     },
     {
@@ -454,7 +455,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-12T17:12:45.800Z",
+      "fetched_at": "2026-12-13T16:30:35.497Z",
       "error": "TypeError: fetch failed"
     }
   ],
