@@ -1,6 +1,6 @@
 {
   "schema_version": "knowledge-hub-reform-tracker.v1",
-  "generated_at": "2026-12-16T13:40:46.113Z",
+  "generated_at": "2026-12-17T08:45:29.757Z",
   "generated_by": "scripts/knowledge-hub/generate-source-fetch-artifact.mjs",
   "extraction_mode": "configured-source-fetch",
   "extraction_mode_label": "Configured source fetch",
@@ -307,7 +307,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-16T13:40:46.113Z",
+      "fetched_at": "2026-12-17T08:45:29.757Z",
       "error": "TypeError: fetch failed"
     },
     {
@@ -320,7 +320,7 @@
       "candidate_count": 1,
       "excluded_count": 11,
       "link_invalid_count": 2,
-      "fetched_at": "2026-12-16T13:40:46.113Z"
+      "fetched_at": "2026-12-17T08:45:29.757Z"
     },
     {
       "id": "president-healthcare-reform-detail",
@@ -332,7 +332,7 @@
       "candidate_count": 1,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-16T13:40:46.113Z"
+      "fetched_at": "2026-12-17T08:45:29.757Z"
     },
     {
       "id": "gov-housing-urbanization-detail",
@@ -344,7 +344,7 @@
       "candidate_count": 1,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-16T13:40:46.113Z"
+      "fetched_at": "2026-12-17T08:45:29.757Z"
     },
     {
       "id": "gov-agriculture-subsidy-detail",
@@ -356,7 +356,7 @@
       "candidate_count": 1,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-16T13:40:46.113Z"
+      "fetched_at": "2026-12-17T08:45:29.757Z"
     },
     {
       "id": "gov-portal-reform-news",
@@ -368,7 +368,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-16T13:40:46.113Z"
+      "fetched_at": "2026-12-17T08:45:29.757Z"
     },
     {
       "id": "cbu-policy-news",
@@ -380,7 +380,7 @@
       "candidate_count": 0,
       "excluded_count": 376,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-16T13:40:46.113Z"
+      "fetched_at": "2026-12-17T08:45:29.757Z"
     },
     {
       "id": "customs-committee-news",
@@ -392,7 +392,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-16T13:40:46.113Z"
+      "fetched_at": "2026-12-17T08:45:29.757Z"
     },
     {
       "id": "mef-policy-news",
@@ -404,7 +404,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-16T13:40:46.113Z",
+      "fetched_at": "2026-12-17T08:45:29.757Z",
       "error": "TypeError: fetch failed"
     },
     {
@@ -417,7 +417,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-16T13:40:46.113Z"
+      "fetched_at": "2026-12-17T08:45:29.757Z"
     },
     {
       "id": "energy-ministry-news",
@@ -429,7 +429,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-16T13:40:46.113Z",
+      "fetched_at": "2026-12-17T08:45:29.757Z",
       "error": "TypeError: fetch failed"
     },
     {
@@ -442,7 +442,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-16T13:40:46.113Z",
+      "fetched_at": "2026-12-17T08:45:29.757Z",
       "error": "TypeError: fetch failed"
     },
     {
@@ -455,7 +455,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-16T13:40:46.113Z",
+      "fetched_at": "2026-12-17T08:45:29.757Z",
       "error": "TypeError: fetch failed"
     }
   ],
@@ -789,6 +789,7 @@
             },
             "summary": {
               "en": "Included by Adopted policy measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program.",
+              "ru": "Эффективно внедряются новые инструменты финансирования. Особое внимание уделено расширению использования инструментов Группы Банка по поддержке развития малого и среднего предпринимательства, реализации мер по сокращению бедности, совместному продвижению программ приватизации государственных предприятий, внедрению искусственного интеллекта в секторах экономики.",
               "uz": "Молиялаштиришнинг янги механизмлари самарали жорий этилмоқда."
             },
             "source_url": {
