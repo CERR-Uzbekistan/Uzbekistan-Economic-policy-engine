@@ -1,6 +1,6 @@
 {
   "schema_version": "knowledge-hub-reform-tracker.v1",
-  "generated_at": "2026-12-20T08:39:07.715Z",
+  "generated_at": "2026-12-21T09:28:04.890Z",
   "generated_by": "scripts/knowledge-hub/generate-source-fetch-artifact.mjs",
   "extraction_mode": "configured-source-fetch",
   "extraction_mode_label": "Configured source fetch",
@@ -303,12 +303,11 @@
       "url": "https://lex.uz/uz/search/official?lang=4&pub_date=month",
       "parser": "lexuz-official-search",
       "fetch_url": "https://lex.uz/uz/search/official?lang=4&pub_date=month",
-      "ok": false,
-      "candidate_count": 0,
+      "ok": true,
+      "candidate_count": 12,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-20T08:39:07.715Z",
-      "error": "TypeError: fetch failed"
+      "fetched_at": "2026-12-21T09:28:04.890Z"
     },
     {
       "id": "president-reform-news",
@@ -316,11 +315,12 @@
       "url": "https://president.uz/en/lists/news",
       "parser": "president-uz-list",
       "fetch_url": "https://president.uz/en/lists/news",
-      "ok": true,
-      "candidate_count": 2,
-      "excluded_count": 10,
-      "link_invalid_count": 2,
-      "fetched_at": "2026-12-20T08:39:07.715Z"
+      "ok": false,
+      "candidate_count": 0,
+      "excluded_count": 0,
+      "link_invalid_count": 0,
+      "fetched_at": "2026-12-21T09:28:04.890Z",
+      "error": "Error: Failed to fetch https://president.uz/en/lists/news: HTTP 403"
     },
     {
       "id": "president-healthcare-reform-detail",
@@ -328,11 +328,12 @@
       "url": "https://president.uz/en/lists/view/9164",
       "parser": "president-uz-detail",
       "fetch_url": "https://president.uz/en/lists/view/9164",
-      "ok": true,
-      "candidate_count": 1,
+      "ok": false,
+      "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-20T08:39:07.715Z"
+      "fetched_at": "2026-12-21T09:28:04.890Z",
+      "error": "Error: Failed to fetch https://president.uz/en/lists/view/9164: HTTP 403"
     },
     {
       "id": "gov-housing-urbanization-detail",
@@ -340,11 +341,12 @@
       "url": "https://gov.uz/en/news/view/153724",
       "parser": "official-detail",
       "fetch_url": "https://gov.uz/en/news/view/153724",
-      "ok": true,
-      "candidate_count": 1,
+      "ok": false,
+      "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-20T08:39:07.715Z"
+      "fetched_at": "2026-12-21T09:28:04.890Z",
+      "error": "Error: Failed to fetch https://gov.uz/en/news/view/153724: HTTP 403"
     },
     {
       "id": "gov-agriculture-subsidy-detail",
@@ -352,11 +354,12 @@
       "url": "https://gov.uz/en/news/view/109178",
       "parser": "official-detail",
       "fetch_url": "https://gov.uz/en/news/view/109178",
-      "ok": true,
-      "candidate_count": 1,
+      "ok": false,
+      "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-20T08:39:07.715Z"
+      "fetched_at": "2026-12-21T09:28:04.890Z",
+      "error": "Error: Failed to fetch https://gov.uz/en/news/view/109178: HTTP 403"
     },
     {
       "id": "gov-portal-reform-news",
@@ -364,11 +367,12 @@
       "url": "https://gov.uz/en/news/news",
       "parser": "html-articles",
       "fetch_url": "https://gov.uz/en/news/news",
-      "ok": true,
+      "ok": false,
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-20T08:39:07.715Z"
+      "fetched_at": "2026-12-21T09:28:04.890Z",
+      "error": "Error: Failed to fetch https://gov.uz/en/news/news: HTTP 403"
     },
     {
       "id": "cbu-policy-news",
@@ -380,7 +384,7 @@
       "candidate_count": 0,
       "excluded_count": 376,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-20T08:39:07.715Z"
+      "fetched_at": "2026-12-21T09:28:04.890Z"
     },
     {
       "id": "customs-committee-news",
@@ -392,7 +396,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-20T08:39:07.715Z"
+      "fetched_at": "2026-12-21T09:28:04.890Z"
     },
     {
       "id": "mef-policy-news",
@@ -404,8 +408,8 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-20T08:39:07.715Z",
-      "error": "TypeError: fetch failed"
+      "fetched_at": "2026-12-21T09:28:04.890Z",
+      "error": "Error: Failed to fetch https://gov.uz/en/imv/news/news: HTTP 403"
     },
     {
       "id": "tax-committee-news",
@@ -413,11 +417,12 @@
       "url": "https://gov.uz/en/soliq/news/news",
       "parser": "govuz-api",
       "fetch_url": "https://api-portal.gov.uz/authorities/news/category?code_name=news&page=1",
-      "ok": true,
+      "ok": false,
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-20T08:39:07.715Z"
+      "fetched_at": "2026-12-21T09:28:04.890Z",
+      "error": "Error: Failed to fetch https://gov.uz/en/soliq/news/news: HTTP 403"
     },
     {
       "id": "energy-ministry-news",
@@ -429,8 +434,8 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-20T08:39:07.715Z",
-      "error": "TypeError: fetch failed"
+      "fetched_at": "2026-12-21T09:28:04.890Z",
+      "error": "Error: Failed to fetch https://gov.uz/en/minenergy/news/news: HTTP 403"
     },
     {
       "id": "investment-trade-ministry-news",
@@ -442,8 +447,8 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-20T08:39:07.715Z",
-      "error": "TypeError: fetch failed"
+      "fetched_at": "2026-12-21T09:28:04.890Z",
+      "error": "Error: Failed to fetch https://gov.uz/en/miit/news/news: HTTP 403"
     },
     {
       "id": "justice-ministry-news",
@@ -455,8 +460,8 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-20T08:39:07.715Z",
-      "error": "TypeError: fetch failed"
+      "fetched_at": "2026-12-21T09:28:04.890Z",
+      "error": "Error: Failed to fetch https://gov.uz/en/adliya/news/news: HTTP 403"
     }
   ],
   "reform_packages": [
@@ -894,9 +899,7 @@
               "uz": "Президентимиз полимер маҳсулотлар корхонаси билан танишди"
             },
             "summary": {
-              "en": "Included by Adopted policy measure, Trade or customs modernization, Structural implementation program with hard reform signal(s): adopted_measure, named_implementation_update; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "В рамках проекта создано 50 новых рабочих мест.",
-              "uz": "Россиянинг “Polymers” компанияси билан ҳамкорликда ташкил этилган мазкур лойиҳа махсус ва кенг ассортиментдаги полиэтилен плёнка маҳсулотлари ишлаб чиқаришга ихтисослашган."
+              "en": "Included by Adopted policy measure, Trade or customs modernization, Structural implementation program with hard reform signal(s): adopted_measure, named_implementation_update; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9269",
@@ -951,10 +954,6 @@
               "en": "Address by the President of the Republic Uzbekistan Shavkat Mirziyoyev at the Fifth Tashkent International Investment Forum",
               "ru": "Выступление Президента Республики Узбекистан Шавката Мирзиёева на пятом Ташкентском международном инвестиционном форуме",
               "uz": "Ўзбекистон Республикаси Президенти Шавкат Мирзиёевнинг бешинчи Тошкент халқаро инвестиция форумидаги нутқи"
-            },
-            "summary": {
-              "ru": "Также из года в год повышается международный кредитный рейтинг Узбекистана. В обеспечении прав инвесторов решающее значение имеет использование сильных институтов и признанных международных механизмов.",
-              "uz": "Жорий йилги форумда дунёнинг 100 дан ортиқ давлатидан 4 мингга яқин хорижий меҳмонлар қатнашаётгани ҳам анжуманимиз нуфузи юксалиб бораётганини яққол тасдиқлайди. Шу билан бирга, Ўзбекистоннинг халқаро кредит рейтинги йил сайин яхшиланиб бормоқда."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9317",
@@ -1042,10 +1041,6 @@
               "ru": "Определены приоритетные задачи по обеспечению высоких темпов экономического роста и повышению благосостояния населения",
               "uz": "Иқтисодиётда юқори ўсишни таъминлаш ва аҳоли фаровонлигини ошириш бўйича устувор вазифалар белгиланди"
             },
-            "summary": {
-              "ru": "В связи с этим на основе принципиально нового подхода будет организована работа на местах по развитию инфраструктуры, обеспечению занятости, поддержке предпринимательства и повышению доходов населения. В этом направлении объявлена «ударная сорокадневка», начата работа по внедрению новой системы в 2 тысячах махаллей, находящихся в тяжелом положении.",
-              "uz": "Ойлик, чораклик ва йиллик режаларни бажармаган раҳбарларга нисбатан масъулият кучайтирилиши белгиланди. Шу боис, жойларда инфратузилма, бандлик, тадбиркорлик ва аҳоли даромадини ошириш бўйича ишлар мутлақо янги ёндашув асосида ташкил этилади."
-            },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9426",
               "ru": "https://president.uz/ru/lists/view/9426",
@@ -1128,10 +1123,6 @@
               "ru": "Рассмотрены ход строительства АЭС и проект города атомщиков",
               "uz": "Атом электр станцияси қурилиши ва атомчилар шаҳарчаси лойиҳаси кўриб чиқилди"
             },
-            "summary": {
-              "ru": "Развитие атомной энергетики имеет стратегическое значение для укрепления энергетической безопасности страны, создания устойчивых базовых генерирующих мощностей и диверсификации источников энергии. В этих целях предложено создать в Фаришском районе промышленную зону площадью 200 гектаров, специализирующуюся на производстве строительных материалов.",
-              "uz": "Интеграциялашган атом электр станцияси лойиҳаси жорий йил 4 июндан қурилишнинг фаол босқичига ўтди. Шу мақсадда Фориш туманида 200 гектар майдонда қурилиш материалларига ихтисослашган саноат зонасини ташкил этиш таклиф қилинди."
-            },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9574",
               "ru": "https://president.uz/ru/lists/view/9574",
@@ -1162,9 +1153,7 @@
               "uz": "Ўзбекистон Президенти Жаҳон божхона ташкилоти бош котибини қабул қилди"
             },
             "summary": {
-              "en": "Included by Adopted policy measure, Trade or customs modernization, Structural implementation program with hard reform signal(s): adopted_measure, named_implementation_update; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "Активно внедряются цифровые решения, обеспечивающие эффективное взаимодействие таможенных органов с бизнесом, сокращаются административные формальности и минимизируются коррупционные риски.",
-              "uz": "Ўзбекистонда божхона соҳасида амалга оширилган кенг кўламли ислоҳотлар натижасида бугунги кунда экспорт юкларининг 94 фоизи ва импорт юкларининг 87 фоизи соддалаштирилган тартибда расмийлаштирилмоқда. Божхона органларининг тадбиркорлик субъектлари билан самарали ҳамкорлигини таъминлайдиган рақамли ечимлар фаол жорий этилмоқда, маъмурий тўсиқлар қисқартирилиб, коррупциявий хавфлар камайтирилмоқда."
+              "en": "Included by Adopted policy measure, Trade or customs modernization, Structural implementation program with hard reform signal(s): adopted_measure, named_implementation_update; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9582",
@@ -1196,8 +1185,7 @@
               "uz": "Ўзбекистон ва Сербия Президентлари қўшма бизнес форумида иштирок этдилар"
             },
             "summary": {
-              "en": "Included by Adopted policy measure, Trade or customs modernization with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program.",
-              "uz": "Ўзаро етказиб бериладиган маҳсулотлар турини кенгайтириш ва божхона тартиб-таомилларини соддалаштириш ҳисобига ўзаро савдо ҳажмини бир неча баробар ошириш бўйича марра белгиланган."
+              "en": "Included by Adopted policy measure, Trade or customs modernization with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9592",
@@ -1313,9 +1301,7 @@
               "uz": "Рақамли технологиялар ва сунъий интеллект – иқтисодиётнинг янги ўсиш нуқталари"
             },
             "summary": {
-              "en": "Included by Adopted policy measure, Trade or customs modernization, Structural implementation program with hard reform signal(s): adopted_measure, named_implementation_update; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "Сегодня в Узбекистане создана прочная основа для развития цифровой экономики. Теперь поставлена задача создать в отрасли 1,5 миллиона высокодоходных рабочих мест.",
-              "uz": "Мулоқотда иштирок этган “Veon”, “Vision Invest”, “Yandeks” каби йирик компаниялар томонидан 14 миллиард долларлик лойиҳалар бўйича таклифлар билдирилгани соҳага қизиқиш ортиб бораётганидан далолат беради. Давлатимиз раҳбари мавжуд имкониятлардан самарали фойдаланиб, хорижлик ҳамкорлар билан тизимли ишлаш орқали яқин йилларда соҳага 20 миллиард доллар инвестиция жалб қилиш, экспорт ҳажмини 5 миллиард долларга етказиш мумкинлигини таъкидлади."
+              "en": "Included by Adopted policy measure, Trade or customs modernization, Structural implementation program with hard reform signal(s): adopted_measure, named_implementation_update; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9913",
@@ -1370,28 +1356,14 @@
           "uz": "680-сон 15.12.2026. Bojxona maʼmuriyatchiligi va tashqi savdo tartibotlari yanada soddalashtirilishi munosabati bilan Vazirlar Mahkamasining 2025-yil 6-noyabrdagi 700-son qarori bilan tasdiqlangan Bojxona auditini oʻtkazish tartibi toʻgʻrisidagi nizomga oʻzgartirish kiritish haqida"
         },
         "short_summary": {
-          "ru": "Сегодня в Узбекистане создана прочная основа для развития цифровой экономики.",
           "uz": "Included by Legal or regulatory change, Trade or customs modernization with hard reform signal(s): legal_or_policy_instrument, adopted_measure; source evidence: legal_text, official_policy_announcement, implementation_program."
         },
         "parameters_or_amounts": {
-          "ru": [
-            "Сегодня в Узбекистане создана прочная основа для развития цифровой экономики.",
-            "Теперь поставлена задача создать в отрасли 1,5 миллиона высокодоходных рабочих мест.",
-            "Проект «Наследники Аль-Хорезми», позволивший бесплатно обучить иностранным языкам и информационным технологиям более 13 тысяч школьников в Каракалпакстане и Хорезме, будет поэтапно внедрен во всех городах и районах страны.",
-            "Будет компенсироваться часть процентных расходов по кредитам, привлекаемым на оснащение центров.",
-            "Со следующего учебного года будет налажена система непрерывного обучения искусственному интеллекту по цепочке «школа – техникум – вуз» начиная с первого класса школ.",
-            "Учителям информатики, получившим национальный сертификат, будет выплачиваться надбавка в размере 50 процентов.",
-            "В 100 школах отдаленных регионов будет протестирована платформа «Учитель искусственного интеллекта».",
-            "Кроме того, со следующего года среди учителей информатики будет проводиться конкурс, по итогам которого в каждой области самый образцовый педагог будет премироваться 350 миллионами сумов."
-          ],
           "uz": [
             "Included by Legal or regulatory change, Trade or customs modernization with hard reform signal(s): legal_or_policy_instrument, adopted_measure; source evidence: legal_text, official_policy_announcement, implementation_program."
           ]
         },
         "digest": {
-          "ru": {
-            "changed": "Сегодня в Узбекистане создана прочная основа для развития цифровой экономики."
-          },
           "uz": {
             "changed": "Included by Legal or regulatory change, Trade or customs modernization with hard reform signal(s): legal_or_policy_instrument, adopted_measure; source evidence: legal_text, official_policy_announcement, implementation_program.",
             "document": "680-сон 15.12.2026. Bojxona maʼmuriyatchiligi va tashqi savdo tartibotlari yanada soddalashtirilishi munosabati bilan Vazirlar Mahkamasining 2025-yil 6-noyabrdagi 700-son qarori bilan tasdiqlangan Bojxona auditini oʻtkazish tartibi toʻgʻrisidagi nizomga oʻzgartirish kiritish haqida"
@@ -1688,8 +1660,7 @@
               "uz": "Ўзбекистон ва Россия Президентлари мамлакатимизда АЭСнинг биринчи энергия блоки қурилишига старт бердилар"
             },
             "summary": {
-              "en": "Included by Adopted policy measure, Structural implementation program with hard reform signal(s): adopted_measure, named_implementation_update; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "Отдельно поблагодарил специалистов Узбекистана и России, принимающих участие в создании первой атомной электростанции в нашей стране за совместную работу и высокий профессионализм."
+              "en": "Included by Adopted policy measure, Structural implementation program with hard reform signal(s): adopted_measure, named_implementation_update; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9282",
@@ -1721,9 +1692,7 @@
               "uz": "Муҳим минераллар хомашё базаси кенгайтирилиб, юқори қўшилган қийматли маҳсулотлар ишлаб чиқарилади"
             },
             "summary": {
-              "en": "Included by Adopted policy measure, Structural implementation program with hard reform signal(s): adopted_measure, named_implementation_update; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "Кроме того, за счет ввода новых производственных мощностей будут созданы сотни рабочих мест, увеличатся поступления в бюджет и расширятся экспортные возможности. Там будут созданы необходимые условия для коммерциализации научных разработок, поддержки стартап-проектов, а также производства высокочистых металлов и инновационной продукции.",
-              "uz": "Жорий йилнинг ўзида 166 миллион долларлик 12 та лойиҳани ишга тушириш режалаштирилган. Чирчиқ шаҳрида ташкил этилаётган нанотаҳлил лабораторияси геология, кончилик ва металлургия лойиҳалари учун замонавий таҳлил хизматларини кўрсатади."
+              "en": "Included by Adopted policy measure, Structural implementation program with hard reform signal(s): adopted_measure, named_implementation_update; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9304",
@@ -1755,9 +1724,7 @@
               "uz": "Қора металлургия саноатини янада ривожлантириш вазифалари белгиланди"
             },
             "summary": {
-              "en": "Included by Adopted policy measure, Structural implementation program with hard reform signal(s): adopted_measure, named_implementation_update; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "Для перевода экономики на модель технологичного и инновационного развития и доведения объема валового внутреннего продукта до 240 миллиардов долларов к 2030 году необходимо обеспечить ежегодный рост экономики не менее чем на 8-9 процентов. В этом процессе развитие металлургической отрасли должно опираться на устойчивую сырьевую базу, выпуск конкурентоспособной продукции и внедрение современных технологий.",
-              "uz": "Соҳада соғлом рақобат муҳити ва нарх барқарорлигини таъминлаш, таъсирчан назорат механизмларини ўрнатиш учун Ҳукуматда алоҳида Лойиҳа офиси ташкил этилади. Уларни хомашё билан барқарор таъминлаш мақсадида четдан хомашёни марказлашган ҳолда олиб келиш бўйича алоҳида компания ташкил этилади."
+              "en": "Included by Adopted policy measure, Structural implementation program with hard reform signal(s): adopted_measure, named_implementation_update; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9410",
@@ -1846,10 +1813,6 @@
               "ru": "Рассмотрены вопросы обеспечения стабильности нефтегазового рынка",
               "uz": "Нефть-газ бозори барқарорлигини таъминлаш масалалари кўриб чиқилди"
             },
-            "summary": {
-              "ru": "За счет работ на месторождениях «Янги Култак», «Ниёз», «Коратау», «Марварид» и «Тегирмон» будет создана возможность дополнительной добычи 887 тысяч кубометров природного газа. Дано поручение установить действенный контроль за недопущением случаев необоснованного ограничения поставок ресурсов, создания искусственного дефицита и действий, направленных на завышение цен.",
-              "uz": "Август ойида 27 та қудуқни ишга тушириш режалаштирилган. Ички бозорда талаб ва таклиф мувозанатини сақлаш, углеводород ресурслари таъминотида узилишларга ҳамда нархларнинг асоссиз ўсишига йўл қўймаслик мақсадида “Ўзбекнефтгаз” акциядорлик жамиятига нефть ва газ қазиб чиқариш бўйича белгиланган прогноз кўрсаткичларини сўзсиз таъминлаш вазифаси қўйилди."
-            },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9492",
               "ru": "https://president.uz/ru/lists/view/9492",
@@ -1880,9 +1843,7 @@
               "uz": "Ҳудудларда ёқилғи-энергетика соҳасидаги ишларни тизимли ташкил этиш вазифалари белгиланди"
             },
             "summary": {
-              "en": "Included by Adopted policy measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "Ранее была поставлена задача создать образцовую систему в 14 районах, отобранных по одному в каждом регионе.",
-              "uz": "Аввалроқ ушбу тажриба асосида ҳар бир ҳудуддан биттадан танлаб олинган 14 та туманда намунавий тизим яратиш вазифаси қўйилган эди. Шу мақсадда ишлар “маҳаллабай” ташкил этилиб, энергетика соҳасидаги муаммоларни жойига чиққан ҳолда ўрганиш ва манзилли чоралар кўриш йўлга қўйилди."
+              "en": "Included by Adopted policy measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9496",
@@ -1914,9 +1875,7 @@
               "uz": "Кичик ва микро гидроэнергетикани ривожлантириш чора-тадбирлари тақдимот қилинди"
             },
             "summary": {
-              "en": "Included by Legal or regulatory change, Adopted policy measure with hard reform signal(s): legal_or_policy_instrument, adopted_measure; source evidence: legal_text, official_policy_announcement, implementation_program.",
-              "ru": "Будет разрешено изменять конструкцию каналов, рек и русел для создания дополнительного напора воды. Также будет разрешено строительство малых и микроГЭС на объектах водного хозяйства для собственных нужд без проведения аукциона.",
-              "uz": "Ўтган йили қабул қилинган алоҳида қарорга мувофиқ, хусусий сектор иштирокида жами 164 мегаватт қувватли қарийб 3 мингта кичик ва микро ГЭС қуриш белгиланган. Аммо бу белгиланган қувватнинг атиги тўртдан бир қисмини ташкил этади."
+              "en": "Included by Legal or regulatory change, Adopted policy measure with hard reform signal(s): legal_or_policy_instrument, adopted_measure; source evidence: legal_text, official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9513",
@@ -1948,9 +1907,7 @@
               "uz": "Давлатимиз раҳбарининг Туркманистонга амалий ташрифи якунланди"
             },
             "summary": {
-              "en": "Included by Adopted policy measure, Structural implementation program with hard reform signal(s): adopted_measure, named_implementation_update; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "Их важным итогом стало подписание Договора о создании Высшего совета стратегического партнерства.",
-              "uz": "Президентимиз саноат кооперациясини ривожлантириш, транспорт боғлиқлигини мустаҳкамлаш ва янги технологияларни жорий этиш, энергетика, сув ресурслари ва экология масалаларини биргаликда ҳал қилиш бўйича таклифларни илгари сурди. Давлатимиз раҳбари ўз нутқида савдо ва саноат ҳамкорлигини кенгайтириш, транспорт алоқаларини ривожлантириш, озиқ-овқат ва энергетика хавфсизлигини мустаҳкамлаш ҳамда кибержиноятчиликка қарши курашиш бўйича таклифларни илгари сурди."
+              "en": "Included by Adopted policy measure, Structural implementation program with hard reform signal(s): adopted_measure, named_implementation_update; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9705",
@@ -1982,9 +1939,7 @@
               "uz": "Иссиқхона хўжалигига “яшил” технологияларни жорий қилиш масалалари кўриб чиқилди"
             },
             "summary": {
-              "en": "Included by Adopted policy measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "Теплицам, работающим на твердом топливе, предложено до 1 декабря текущего года перейти на указанные источники энергии. С 15 октября текущего года по 15 марта следующего года в тепличных хозяйствах будет осуществляться постоянный экологический мониторинг.",
-              "uz": "Шу боис, Тошкент шаҳри ва унга туташ бешта туманда иссиқхоналар учун “яшил” технологияларга асосланган махсус экологик тартиб жорий этиш таклиф қилинди. Қаттиқ ёқилғида ишлаётган иссиқхоналарга жорий йил 1 декабрга қадар ушбу манбаларга ўтиш таклиф қилинади."
+              "en": "Included by Adopted policy measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9711",
@@ -2016,9 +1971,7 @@
               "uz": "Давлатимиз раҳбари ёқилғи-энергетика тармоғидаги ислоҳотларни жадаллаштириш юзасидан сармоядорлар билан мулоқот ўтказди"
             },
             "summary": {
-              "en": "Included by Adopted policy measure, Structural implementation program with hard reform signal(s): adopted_measure, named_implementation_update; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "За последние десять лет энергетический рынок открылся для частных инвестиций, внедрены механизмы государственно-частного партнерства. Они предусматривают создание 3 тысячи мегаватт генерирующих и 400 мегаватт накопительных мощностей.",
-              "uz": "Сўнгги ўн йилда энергетика бозори хусусий сармояга очилиб, давлат-хусусий шериклик механизмлари жорий этилди. Қайси ҳудудда қандай қувват зарурлиги олдиндан режалаштирилиб, тайёр лойиҳалар очиқ танловга чиқарилади."
+              "en": "Included by Adopted policy measure, Structural implementation program with hard reform signal(s): adopted_measure, named_implementation_update; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9726",
@@ -2050,9 +2003,7 @@
               "uz": "Бухоро туманида нефть-кимё кластери кенгаймоқда"
             },
             "summary": {
-              "en": "Included by Adopted policy measure, Structural implementation program with hard reform signal(s): adopted_measure, named_implementation_update; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "До конца 2028 года планируется реализовать инвестиционный проект стоимостью 292 миллиона долларов.",
-              "uz": "2028 йил якунига қадар 292 миллион долларлик инвестиция лойиҳасини амалга ошириш режалаштирилган. Корхона Қозоғистон, Қирғизистон, Тожикистон, Туркманистон, Афғонистон ва Европа Иттифоқи мамлакатларига йилига 180 минг тоннага яқин нефть-кимё маҳсулотлари, автобензин ва дизель ёқилғисини экспорт қилишни режалаштирмоқда."
+              "en": "Included by Adopted policy measure, Structural implementation program with hard reform signal(s): adopted_measure, named_implementation_update; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9812",
@@ -2084,9 +2035,7 @@
               "uz": "Президентимиз Юқори Чирчиқдаги йирик электротехника корхонаси имкониятлари билан танишди"
             },
             "summary": {
-              "en": "Included by Adopted policy measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "Здесь создано более 1 тысячи рабочих мест и налажен выпуск свыше 1,5 тысячи наименований продукции. В этих целях намечено создать в регионах филиалы проектных институтов, специализирующихся на энергетической отрасли.",
-              "uz": "Шу мақсадда ҳудудларда энергетика соҳасига ихтисослашган лойиҳа институтларининг филиаллари ташкил этилиши белгиланди."
+              "en": "Included by Adopted policy measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9832",
@@ -2527,9 +2476,7 @@
               "uz": "Ўзбекистон Президенти Жаҳон банки билан шерикликни янада ривожлантириш масалаларини муҳокама қилди"
             },
             "summary": {
-              "en": "Included by Adopted policy measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "Эффективно внедряются новые инструменты финансирования. Особое внимание уделено расширению использования инструментов Группы Банка по поддержке развития малого и среднего предпринимательства, реализации мер по сокращению бедности, совместному продвижению программ приватизации государственных предприятий, внедрению искусственного интеллекта в секторах экономики.",
-              "uz": "Молиялаштиришнинг янги механизмлари самарали жорий этилмоқда."
+              "en": "Included by Adopted policy measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9364",
@@ -2981,9 +2928,7 @@
               "uz": "Ўзбекистон Президенти Жаҳон банки раҳбариятини қабул қилди"
             },
             "summary": {
-              "en": "Included by Adopted policy measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "Особое внимание уделено разработке новой Программы роста и Страновой программы партнерства, улучшению делового климата, развитию инфраструктуры, мобилизации частного капитала, созданию высокодоходных рабочих мест и расширению доступа малого и среднего бизнеса к финансированию.",
-              "uz": "Жорий йил бошидан буён умумий қиймати қарийб 1,5 миллиард долларлик лойиҳалар маъқулланди, уларни тайёрлаш муддати эса 19 ойдан 9 ойгача қисқартирилди."
+              "en": "Included by Adopted policy measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9917",
@@ -3015,9 +2960,7 @@
               "uz": "Халқаро тараққиёт уюшмасининг 21-оралиқ анжумани иштирокчиларига"
             },
             "summary": {
-              "en": "Included by Adopted policy measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "В результате масштабных реформ по либерализации валютного рынка в Новом Узбекистана, приватизации и внедрения механизмов государственно-частного партнерства, трансформации банковско-финансовой системы в последние десять лет средний ежегодный рост нашей экономики превышает 6 процентов. Для мобилизации дополнительных ресурсов в следующем финансовом цикле Ассоциации, их рационального использования и создания новых высокодоходных рабочих мест мы выдвигаем инициативу “Ташкентский призыв к действию”.",
-              "uz": "Янги Ўзбекистонда валюта бозорини либераллаштириш, хусусийлаштириш ва давлат-хусусий шериклик механизмларини жорий этиш, банк-молия тизимини трансформация қилиш каби кенг кўламли ислоҳотларимиз натижасида сўнгги ўн йилда иқтисодиётимиз йилига ўртача 6 фоиздан юқори ўсди. Мамлакатларни таълимни меҳнат бозори эҳтиёжларига мослаштириш, тиббий хизматларни ривожлантириш ҳамда ушбу соҳаларда илғор тажриба алмашувини кенгайтиришни таклиф этаман."
+              "en": "Included by Adopted policy measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9918",
@@ -3046,7 +2989,7 @@
         },
         "short_summary": {
           "ru": "В результате масштабных реформ по либерализации валютного рынка в Новом Узбекистана, приватизации и внедрения механизмов государственно-частного партнерства, трансформации банковско-финансовой системы в последние десять лет средний ежегодный рост нашей экономики превышает 6 процентов.",
-          "uz": "Янги Ўзбекистонда валюта бозорини либераллаштириш, хусусийлаштириш ва давлат-хусусий шериклик механизмларини жорий этиш, банк-молия тизимини трансформация қилиш каби кенг кўламли ислоҳотларимиз натижасида сўнгги ўн йилда иқтисодиётимиз йилига ўртача 6 фоиздан юқори ўсди."
+          "uz": "Included by Legal or regulatory change, Adopted policy measure, Structural implementation program with hard reform signal(s): legal_or_policy_instrument, adopted_measure, named_implementation_update; source evidence: legal_text, official_policy_announcement, implementation_program."
         },
         "parameters_or_amounts": {
           "ru": [
@@ -3056,9 +2999,7 @@
             "Пользуясь случаем, выражаю искреннюю признательность странам-членам и нашим партнерам за участие в этом форуме, пусть он будет насыщен конструктивными итогами."
           ],
           "uz": [
-            "Янги Ўзбекистонда валюта бозорини либераллаштириш, хусусийлаштириш ва давлат-хусусий шериклик механизмларини жорий этиш, банк-молия тизимини трансформация қилиш каби кенг кўламли ислоҳотларимиз натижасида сўнгги ўн йилда иқтисодиётимиз йилига ўртача 6 фоиздан юқори ўсди.",
-            "Мамлакатларни таълимни меҳнат бозори эҳтиёжларига мослаштириш, тиббий хизматларни ривожлантириш ҳамда ушбу соҳаларда илғор тажриба алмашувини кенгайтиришни таклиф этаман.",
-            "Уюшманинг техник кўмак платформалари доирасида сунъий интеллектни жорий этиш, стартаплар ва технологик тадбиркорликни қўллаб-қувватлаш бўйича қўшма дастурларни амалга ошириш мақсадга мувофиқ, деб ҳисоблаймиз."
+            "Included by Legal or regulatory change, Adopted policy measure, Structural implementation program with hard reform signal(s): legal_or_policy_instrument, adopted_measure, named_implementation_update; source evidence: legal_text, official_policy_announcement, implementation_program."
           ]
         },
         "digest": {
@@ -3067,7 +3008,7 @@
             "document": "Участникам 21-й промежуточной встречи Международной ассоциации развития"
           },
           "uz": {
-            "changed": "Янги Ўзбекистонда валюта бозорини либераллаштириш, хусусийлаштириш ва давлат-хусусий шериклик механизмларини жорий этиш, банк-молия тизимини трансформация қилиш каби кенг кўламли ислоҳотларимиз натижасида сўнгги ўн йилда иқтисодиётимиз йилига ўртача 6 фоиздан юқори ўсди.",
+            "changed": "Included by Legal or regulatory change, Adopted policy measure, Structural implementation program with hard reform signal(s): legal_or_policy_instrument, adopted_measure, named_implementation_update; source evidence: legal_text, official_policy_announcement, implementation_program.",
             "document": "Халқаро тараққиёт уюшмасининг 21-оралиқ анжумани иштирокчиларига"
           }
         }
@@ -3266,10 +3207,6 @@
               "ru": "Рассмотрены меры по сокращению бюрократии при оказании государственных услуг",
               "uz": "Давлат хизматларини кўрсатишда бюрократияни қисқартириш чоралари кўриб чиқилди"
             },
-            "summary": {
-              "ru": "При Агентстве стратегического развития и реформ создан отдельный проектный офис. В частности, предложено внедрить принцип «нулевой бюрократии» в 783 видах государственных услуг.",
-              "uz": "Стратегик ривожланиш ва ислоҳотлар агентлиги ҳузурида алоҳида лойиҳа офиси ташкил этилган. Хусусан, 783 та давлат хизматига “ноль бюрократия” тамойилини жорий этиш таклиф қилинди."
-            },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9197",
               "ru": "https://president.uz/ru/lists/view/9197",
@@ -3298,9 +3235,6 @@
               "en": "President of Uzbekistan to pay working visit to Kazakhstan",
               "ru": "Президент Узбекистана посетит Казахстан с рабочим визитом",
               "uz": "Ўзбекистон Президенти амалий ташриф билан Қозоғистонда бўлади"
-            },
-            "summary": {
-              "uz": "Тадбир давомида кўп томонлама ҳамкорликни, биринчи навбатда, савдо-иқтисодиёт, инвестиция, транспорт-коммуникация ва экология соҳаларида ҳамда рақамли инфратузилмани ривожлантириш, инновацион технологияларни жорий этиш ва сунъий интеллектни амалда қўллаш борасида янада кенгайтириш хусусида сўз юритилади."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9207",
@@ -3332,9 +3266,7 @@
               "uz": "Тоғ-кон саноати ва геология соҳасида рақамли технологияларни кенг жорий этиш чоралари кўриб чиқилди"
             },
             "summary": {
-              "en": "Included by Adopted policy measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "Также внедрена информационная система «Геомониторинг», оцифрованы данные по более чем 2 тысячам месторождений. В этих целях планируется внедрить решения на основе искусственного интеллекта на всех этапах геологоразведочного процесса.",
-              "uz": "Шунингдек, “Геомониторинг” ахборот тизими жорий қилиниб, 2 мингдан ортиқ қазилма участкаларига оид маълумотлар рақамлаштирилган. Шу мақсадда геология-қидирув жараёнларининг барча босқичларига сунъий интеллект ечимларини жорий этиш режалаштирилган."
+              "en": "Included by Adopted policy measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9294",
@@ -3366,9 +3298,7 @@
               "uz": "Давлат бошқарувида ягона рақамли платформани жорий этиш чоралари кўриб чиқилди"
             },
             "summary": {
-              "en": "Included by Adopted policy measure, Structural implementation program with hard reform signal(s): adopted_measure, parameter_change, named_implementation_update; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "За последние годы в нашей стране проведена широкомасштабная работа по расширению цифровых государственных услуг, внедрению современных информационных систем в деятельность государственных органов, а также повышению удобств для населения и субъектов предпринимательства. Благодаря этому Узбекистан поднялся на 24 позиции в рейтинге ООН по развитию электронного правительства.",
-              "uz": "Сўнгги йилларда мамлакатимизда рақамли давлат хизматларини кенгайтириш, давлат идоралари фаолиятига замонавий ахборот тизимларини жорий этиш, аҳоли ва тадбиркорлар учун қулайликларни ошириш бўйича кенг кўламли ишлар амалга оширилди. Жорий йилда рақамли хизматлар сони 880 тага, улардан фойдаланувчилар сони эса 15,5 миллион нафарга етиши кутилмоқда."
+              "en": "Included by Adopted policy measure, Structural implementation program with hard reform signal(s): adopted_measure, parameter_change, named_implementation_update; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9391",
@@ -3398,10 +3328,6 @@
               "en": "Artificial Intelligence Center for youth established in Balykchi",
               "ru": "В Балыкчи создан центр искусственного интеллекта для молодежи",
               "uz": "Балиқчида ёшлар учун сунъий интеллект маркази ташкил этилди"
-            },
-            "summary": {
-              "ru": "Центр создан предприятием «Akademiya IT Star» согласно постановлению главы нашего государства от 26 февраля 2024 года, направленного на развитие экспорта услуг в сфере цифровизации. Поэтому важно расширять в регионах условия для освоения современных IT-профессий, развития практических навыков и создания конкурентоспособных программных продуктов.",
-              "uz": "“Akademiya IT Star” корхонаси томонидан ташкил этилган ушбу марказ давлатимиз раҳбарининг 2024 йил 26 февралдаги рақамлаштириш соҳасида хизматлар экспортини ривожлантиришга доир қарори асосида барпо этилган. Самимий мулоқот давомида йигит-қизлар мамлакатимизда стартап экотизимини янада ривожлантиришга қаратилган янги ташаббус ва таклифларини билдирди."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9659",
@@ -3462,9 +3388,7 @@
               "uz": "Рақамли таълим орқали ёшлар учун имкониятлар кенгайтирилади"
             },
             "summary": {
-              "en": "Included by Adopted policy measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "Цель по созданию 300 тысяч рабочих мест в сфере IT, намеченная на 2030 год, достигнута уже в этом году. Для этого необходимо сформировать корпус национальных тренеров, ускорить запуск онлайн-платформ и краткосрочных курсов по цифровым навыкам, а также развивать научные исследования и широко внедрять их результаты на практике.",
-              "uz": "Ахборот технологиялари соҳасида 2030 йилгача 300 мингта иш ўрни яратиш бўйича белгиланган мақсадга жорий йилнинг ўзида эришилди. Бунинг учун ёшларни ўқитишдан бошлаб, касбий кўникмаларини тасдиқлаш ва ишга жойлаштиришгача бўлган жараёнларни қамраб олувчи ягона рақамли таълим экотизимини шакллантириш зарур."
+              "en": "Included by Adopted policy measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9753",
@@ -3496,9 +3420,7 @@
               "uz": "Рақамли технологиялар ва стартап лойиҳаларини ривожлантириш имкониятлари кенгаймоқда"
             },
             "summary": {
-              "en": "Included by Adopted policy measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "В их числе – проекты по обучению роботов решению прикладных задач, внедрению искусственного интеллекта в медицину и автоматизации бизнес-процессов в сфере розничной торговли. Продемонстрированы также достижения нашей молодежи на международных олимпиадах и соревнованиях по информатике, искусственному интеллекту и робототехнике, а также созданные ими образцы робототехники.",
-              "uz": "Бинода мижозларга хизмат кўрсатиш заллари, конференция ва музокара хоналари, коворкинг майдонлари ҳамда кутубхона ташкил этилган. Жорий йилда илк бор 300 миллион долларлик еврооблигацияларини Лондон фонд биржасида жойлаштирган."
+              "en": "Included by Adopted policy measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9912",
@@ -4103,9 +4025,6 @@
               "ru": "Министерство экономики и финансов Республики Узбекистан",
               "uz": "Ахборот тизимлари ва сунъий интеллект технологияларини ривожлантириш юзасидан 2026 йил 1-чораги давомида бажарилган ишлар бўйича маълумот"
             },
-            "summary": {
-              "uz": "бўйича: Иқтисодиёт ва молия вазирлигининг тегишли функция ва вазифаларини рақамлаштиришга қаратилган 4 та устувор лойиҳа амалга оширилди. С унъий интеллект ( AI ) технологияларини жорий қилиш бўйича: Иқтисодиёт ва молия вазирлигида сунъий интеллект ташаббусларини тизимли мувофиқлаштириш ҳамда стратегик ривожлантириш мақсадида «Сунъий интеллект технологияларини жорий қилиш жараёнларини жадаллаштириш юзасидан Ишчи гуруҳ» ташкил этилди."
-            },
             "source_url": {
               "en": "https://gov.uz/en/imv/news/view/164666",
               "ru": "https://gov.uz/ru/imv/news/view/164666",
@@ -4192,9 +4111,7 @@
               "uz": "Энергетика тармоғида бошқарув ва масъулиятни кучайтириш бўйича устувор вазифалар белгиланди"
             },
             "summary": {
-              "en": "Included by Adopted policy measure, Fiscal, tax, budget, subsidy, or tariff measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program, budget_tax_measure, regulatory_parameter_change.",
-              "ru": "Созданы необходимые правовые и организационные условия для привлечения частного сектора и иностранных инвесторов. Вместе с тем указано на то, что сохраняются серьезные недостатки в вопросах эффективного использования созданных возможностей, управления системой, а также обеспечения исполнительской дисциплины и надлежащего контроля на местах.",
-              "uz": "Жорий йилнинг июнь-июль ойларида электр тармоқларида 4 мингга яқин авария содир бўлган. “Миллий электр тармоқлари”, “Иссиқлик электр станциялари”, “Ўзтрансгаз” ва “Ҳудудгазтаъминот” раҳбарларига йил якунигача синов муддати белгиланди."
+              "en": "Included by Adopted policy measure, Fiscal, tax, budget, subsidy, or tariff measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program, budget_tax_measure, regulatory_parameter_change."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9456",
@@ -4360,9 +4277,7 @@
               "uz": "Давлат хизматчилари меҳнатига ҳақ тўлаш тизимини такомиллаштириш бўйича таклифлар кўриб чиқилди"
             },
             "summary": {
-              "en": "Included by Adopted policy measure, Fiscal, tax, budget, subsidy, or tariff measure with hard reform signal(s): adopted_measure, parameter_change; source evidence: official_policy_announcement, implementation_program, budget_tax_measure, regulatory_parameter_change.",
-              "ru": "В этой связи предложено внедрить единую, прозрачную и основанную на результатах систему оплаты труда государственных гражданских служащих. На основе международного опыта предложено внедрить новую тарифную сетку, состоящую из 11 разрядов и 6 ступеней.",
-              "uz": "Сўнгги йилларда давлат хизматида кадрларни танлаш, ишга жойлаш ва рағбатлантириш тизимини такомиллаштириш бўйича кенг кўламли ислоҳотлар амалга оширилди. Шу боис, давлат фуқаролик хизматчилари меҳнатига ҳақ тўлашнинг ягона, очиқ ва натижага асосланган тизимини жорий этиш таклиф қилинди."
+              "en": "Included by Adopted policy measure, Fiscal, tax, budget, subsidy, or tariff measure with hard reform signal(s): adopted_measure, parameter_change; source evidence: official_policy_announcement, implementation_program, budget_tax_measure, regulatory_parameter_change."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9484",
@@ -4475,9 +4390,7 @@
               "uz": "Миллий статистикада маълумотларни бошқаришнинг янги модели жорий этилади"
             },
             "summary": {
-              "en": "Included by Adopted policy measure, Fiscal, tax, budget, subsidy, or tariff measure with hard reform signal(s): adopted_measure, parameter_change; source evidence: official_policy_announcement, implementation_program, budget_tax_measure, regulatory_parameter_change.",
-              "ru": "Кроме того, будут переоценены показатели национальных счетов за 2017–2025 годы. Будут обновлены статистические регистры предприятий и организаций и создана надежная основа для проведения выборочных наблюдений.",
-              "uz": "Бундай ўзгаришлар аҳоли таркиби, яшаш манзиллари, ер ресурслари, қишлоқ хўжалиги ҳамда озиқ-овқат манбалари тўғрисида аниқ ва ишончли маълумотларга бўлган эҳтиёжни оширди. Жараёнларнинг рақамлаштирилгани ҳисобига рўйхатга олиш харажати аҳоли жон бошига 1,5 минг сўмдан ошмади."
+              "en": "Included by Adopted policy measure, Fiscal, tax, budget, subsidy, or tariff measure with hard reform signal(s): adopted_measure, parameter_change; source evidence: official_policy_announcement, implementation_program, budget_tax_measure, regulatory_parameter_change."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9573",
@@ -4508,10 +4421,6 @@
               "ru": "Критически проанализирована работа по обеспечению занятости и повышению доходов населения",
               "uz": "Аҳоли бандлиги ва даромадини ошириш бўйича ишлар танқидий таҳлил қилинди"
             },
-            "summary": {
-              "ru": "В этой связи подчеркнуто: если предприниматели предлагают готовые проекты по созданию детских садов, школ и техникумов и намерены бесплатно обучать детей из нуждающихся семей, государство готово выставлять земельные участки на аукцион со стартовой ценой 1 миллион сумов. Работа будет вестись в уведомительном порядке.",
-              "uz": "Унда ҳудудларда ишни ташкил этиш тартиби тубдан ўзгартирилиб, асосий ваколат ва ресурсларни туман даражасига тушириш белгиланганди. Янги тизимга мувофиқ, ҳар бир вилоят ва туманда ҳоким бошчилигида штаблар ташкил этилиб, бандлик идоралари ва иқтисодий комплекс ташкилотлари одамларни иш билан таъминлаш ва даромадини ошириш масалаларини жойнинг ўзида ҳал қилиши лозим."
-            },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9594",
               "ru": "https://president.uz/ru/lists/view/9594",
@@ -4540,10 +4449,6 @@
               "en": "Andijan introduces artificial intelligence and dual education in the textile industry",
               "ru": "В Андижане искусственный интеллект и дуальное образование внедряются в текстильную промышленность",
               "uz": "Андижонда тўқимачилик саноатига сунъий интеллект ва дуал таълим жорий этилмоқда"
-            },
-            "summary": {
-              "ru": "Чтобы повысить квалификацию работников, здесь внедрили систему дуального образования.",
-              "uz": "Бу ерда ишчи-ходимларнинг малакасини ошириш мақсадида дуал таълим тизими йўлга қўйилган. Корхонада ишлаб чиқариш жараёни замонавий стандартлар асосида ташкил этилган."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9650",
@@ -4743,9 +4648,7 @@
               "uz": "Кино соҳасида бошқарувни тубдан ислоҳ қилиш режалаштирилмоқда"
             },
             "summary": {
-              "en": "Included by Adopted policy measure, Fiscal, tax, budget, subsidy, or tariff measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program, budget_tax_measure, regulatory_parameter_change.",
-              "ru": "Сняты фильмы, посвященные историческим личностям и формированию национального самосознания, созданы современные кинопавильоны. Недавно обновлено руководство Агентства кинематографии, перед ведомством поставлены задачи по внедрению в сферу современных методов управления, созданию прозрачной системы распределения государственных средств и грантов, организации условий для авторского кино и решению ряда других вопросов.",
-              "uz": "Қолаверса, фильмларнинг маркетинги, дистрибуция ва халқаро сотуви бўйича тизим йўлга қўйилмаган. Хусусан, Кинематография агентлиги, унинг тизимидаги 19 та ташкилот ва Кинематография жамғармасини тугатиш, уларнинг ваколатларини Маданият вазирлигига ўтказиш, бўшаган биноларни аукционда сотувга чиқариш таклиф қилинди."
+              "en": "Included by Adopted policy measure, Fiscal, tax, budget, subsidy, or tariff measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program, budget_tax_measure, regulatory_parameter_change."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9779",
@@ -4777,9 +4680,7 @@
               "uz": "Давлатимиз раҳбари киноижодкорлар билан учрашиб, миллий кинематография соҳасини ривожлантиришнинг янги вазифаларини белгилаб берди"
             },
             "summary": {
-              "en": "Included by Adopted policy measure, Fiscal, tax, budget, subsidy, or tariff measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program, budget_tax_measure, regulatory_parameter_change.",
-              "ru": "Были созданы такие исторические фильмы, как «Исламходжа», «Ибрат», «Авлони», «Абдулла Кадыри», «Ветер Коканда», «Мукими», «Илхак», «Узбекская девушка» и «Бахадур Ялангтуш». Агентство кинематографии будет упразднено, а полномочия по реализации государственной политики в этой сфере перейдут к Министерству культуры.",
-              "uz": "Вазирликда Кино санъати департаменти ташкил этилиб, унинг раҳбари мақоми вазир ўринбосарига тенглаштирилади. Давлат муассасаси бўлган “Ўзбекфильм” ўрнида замонавий бизнес модели асосида ишлайдиган “Ўзбекфильм” миллий кинокомпанияси ташкил этилади."
+              "en": "Included by Adopted policy measure, Fiscal, tax, budget, subsidy, or tariff measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program, budget_tax_measure, regulatory_parameter_change."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9780",
@@ -4916,10 +4817,6 @@
               "ru": "Определены очередные задачи по реализации инвестиционных проектов в Новом Ташкенте",
               "uz": "Янги Тошкентда инвестиция лойиҳаларини амалга ошириш бўйича навбатдаги вазифалар белгиланди"
             },
-            "summary": {
-              "ru": "Глава нашего государства подчеркнул, что исходя из договоренностей, достигнутых в ходе предыдущей встречи, для инвесторов в Новом Ташкенте внедрены необходимые льготы и механизмы. Внедрены механизмы, которые в зависимости от объема инвестиций позволяют снизить стартовую стоимость земельных участков, а также выделить их напрямую в рамках процедуры «Swiss Challenge».",
-              "uz": "Давлатимиз раҳбари Янги Тошкентда инвесторлар учун қулай шарт-шароитлар яратиш бўйича аввалги учрашувда эришилган келишувлар асосида зарур имтиёз ва механизмлар жорий этилганини таъкидлади. Фойда солиғининг ставкаси 1 фоиз эти белгиланди."
-            },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9907",
               "ru": "https://president.uz/ru/lists/view/9907",
@@ -4947,7 +4844,7 @@
         },
         "short_summary": {
           "ru": "Глава нашего государства подчеркнул, что исходя из договоренностей, достигнутых в ходе предыдущей встречи, для инвесторов в Новом Ташкенте внедрены необходимые льготы и механизмы.",
-          "uz": "Давлатимиз раҳбари Янги Тошкентда инвесторлар учун қулай шарт-шароитлар яратиш бўйича аввалги учрашувда эришилган келишувлар асосида зарур имтиёз ва механизмлар жорий этилганини таъкидлади."
+          "uz": "Included by Legal or regulatory change, Adopted policy measure, Fiscal, tax, budget, subsidy, or tariff measure with hard reform signal(s): legal_or_policy_instrument, adopted_measure; source evidence: legal_text, official_policy_announcement, implementation_program, budget_tax_measure, regulatory_parameter_change."
         },
         "parameters_or_amounts": {
           "ru": [
@@ -4961,13 +4858,7 @@
             "Будет создана прозрачная система содействия соотечественникам-инвесторам в выборе земельных участков и других площадок для реализации их проектов."
           ],
           "uz": [
-            "Давлатимиз раҳбари Янги Тошкентда инвесторлар учун қулай шарт-шароитлар яратиш бўйича аввалги учрашувда эришилган келишувлар асосида зарур имтиёз ва механизмлар жорий этилганини таъкидлади.",
-            "Фойда солиғининг ставкаси 1 фоиз эти белгиланди.",
-            "Инвестиция ҳажмидан келиб чиқиб, ер участкаларининг бошланғич нархини пасайтириш ҳамда ерларни “Swiss Challenge” тартибида тўғридан-тўғри ажратиш механизмлари жорий қилинди.",
-            "– Фурсатдан фойдаланиб, барча ватандошларимизни Ўзбекистонда ва Янги Тошкент мегалойиҳасида ўз бизнес ғоялари билан иштирок этишга таклиф қиламан.",
-            "Уларнинг Ўзбекистонда яшаши ва тадбиркорлик фаолияти билан шуғулланиши учун қўшимча қулайликлар яратиш мақсадида “Ватандош ID” картаси жорий этилади.",
-            "Ватандош инвесторларнинг лойиҳалари учун ер участкалари ва бошқа майдонларни танлашда кўмаклашишнинг шаффоф тизими йўлга қўйилади.",
-            "Ватандошлар учун ягона инвестиция платформаси орқали мурожаат қилиш, зарур ҳужжатларни тақдим этиш ва ўз лойиҳаларининг амалга оширилишини кузатиб бориш имкониятини яратиш вазифаси қўйилди."
+            "Included by Legal or regulatory change, Adopted policy measure, Fiscal, tax, budget, subsidy, or tariff measure with hard reform signal(s): legal_or_policy_instrument, adopted_measure; source evidence: legal_text, official_policy_announcement, implementation_program, budget_tax_measure, regulatory_parameter_change."
           ]
         },
         "digest": {
@@ -4976,7 +4867,7 @@
             "document": "Определены очередные задачи по реализации инвестиционных проектов в Новом Ташкенте"
           },
           "uz": {
-            "changed": "Давлатимиз раҳбари Янги Тошкентда инвесторлар учун қулай шарт-шароитлар яратиш бўйича аввалги учрашувда эришилган келишувлар асосида зарур имтиёз ва механизмлар жорий этилганини таъкидлади.",
+            "changed": "Included by Legal or regulatory change, Adopted policy measure, Fiscal, tax, budget, subsidy, or tariff measure with hard reform signal(s): legal_or_policy_instrument, adopted_measure; source evidence: legal_text, official_policy_announcement, implementation_program, budget_tax_measure, regulatory_parameter_change.",
             "document": "Янги Тошкентда инвестиция лойиҳаларини амалга ошириш бўйича навбатдаги вазифалар белгиланди"
           }
         }
@@ -5394,9 +5285,7 @@
               "uz": "Янги Тошкентда инвесторлар учун янги имкониятлар яратилади"
             },
             "summary": {
-              "en": "Included by Adopted policy measure, Structural implementation program with hard reform signal(s): adopted_measure, parameter_change, named_implementation_update; source evidence: official_policy_announcement, implementation_program.",
-              "ru": "До конца года в Новом Ташкенте планируется сдать 20 тысяч квартир. Для привлечения крупных коммерческих объектов будет внедрен механизм выделения земельных участков на основе открытой инициативы и принципа «Swiss Challenge».",
-              "uz": "Йил охиригача шаҳарда 20 минг хонадонни фойдаланишга топшириш режалаштирилган. Келгуси йил 20 ёшгача бўлган футболчилар ўртасидаги жаҳон чемпионати муносабати билан меҳмонхона, овқатланиш ва кўнгилочар масканларга эҳтиёжни ҳисоблаб, тадбиркорларга аниқ инвестиция таклифларини тақдим этиш топширилди."
+              "en": "Included by Adopted policy measure, Structural implementation program with hard reform signal(s): adopted_measure, parameter_change, named_implementation_update; source evidence: official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9708",
@@ -5428,9 +5317,7 @@
               "uz": "Электротехника саноатини технологик жиҳатдан янги босқичга олиб чиқиш вазифалари белгиланди"
             },
             "summary": {
-              "en": "Included by Legal or regulatory change, Adopted policy measure, Structural implementation program with hard reform signal(s): legal_or_policy_instrument, adopted_measure, parameter_change, named_implementation_update; source evidence: legal_text, official_policy_announcement, implementation_program.",
-              "ru": "В ближайшие десять лет совместно с зарубежными партнерами планируется реализовать проекты на сумму 450 миллиардов долларов в различных отраслях экономики. К примеру, к 2030 году мощности по хранению энергии в нашей стране планируется довести до 4,5 гигаватта.",
-              "uz": "Натижада жорий йилда электротехника маҳсулотларини ишлаб чиқариш ҳажми 50 триллион сўмга етди. Масалан, 2030 йилгача мамлакатимизда энергия сақлаш қувватларини 4,5 гигаваттга етказиш режалаштирилган."
+              "en": "Included by Legal or regulatory change, Adopted policy measure, Structural implementation program with hard reform signal(s): legal_or_policy_instrument, adopted_measure, parameter_change, named_implementation_update; source evidence: legal_text, official_policy_announcement, implementation_program."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9831",
@@ -5622,10 +5509,6 @@
               "en": "President reviews new framework for pasture restoration and use",
               "ru": "Рассмотрен новый порядок восстановления и использования пастбищ",
               "uz": "Яйловларни тиклаш ва улардан фойдаланишнинг янги тартиби кўриб чиқилди"
-            },
-            "summary": {
-              "ru": "Перед хокимами поставлена задача восстановить 620 тысяч гектаров до конца текущего года и 3 миллиона 700 тысяч гектаров в следующем году, повысив их продуктивность. Совместно с Агентством по развитию животноводства и пастбищного хозяйства в месячный срок они утвердят комплексные программы по сокращению площади деградировавших земель на 10 процентов в текущем году и на 20 процентов – в следующем.",
-              "uz": "Улар Чорвачилик ва яйлов хўжалигини ривожлантириш агентлиги билан бир ой муддатда деградацияга учраган майдонларни жорий йилда 10 фоизга, келаси йили 20 фоизга қисқартириш бўйича комплекс дастурларни тасдиқлайди. Бу имкониятдан фойдаланиб, 11 та тадбиркор сув ҳавзалари қуриш ва ёмғирлатиб суғориш технологиясини жорий этишга киришган."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9713",
@@ -6051,10 +5934,6 @@
               "ru": "Определены приоритетные задачи по обеспечению продовольственной безопасности и развитию животноводства",
               "uz": "Озиқ-овқат хавфсизлиги ва чорвачилик соҳасини ривожлантириш бўйича устувор вазифалар белгиланди"
             },
-            "summary": {
-              "ru": "Так, будет создан Комитет по безопасности пищевой продукции, который охватит все надзорные процессы на основе принципа «от поля до стола». Он будет сформирован на базе Агентства по карантину и защите растений, Комитета по развитию ветеринарии и ответственного за безопасность пищевой продукции направления Комитета санитарно-эпидемиологического благополучия.",
-              "uz": "Унга мувофиқ, “даладан дастурхонгача” тамойили асосида барча назорат жараёнларини қамраб оладиган Озиқ-овқат маҳсулоти хавфсизлиги қўмитаси ташкил этилади. Озиқ-овқат маҳсулотларини мажбурий сертификатлаш бекор қилиниб, унинг ўрнига хавфга асосланган назорат ва текширув тартиби жорий этилади."
-            },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9198",
               "ru": "https://president.uz/ru/lists/view/9198",
@@ -6085,9 +5964,7 @@
               "uz": "Балиқчилик тармоғини ривожлантириш чоралари муҳокама қилинди"
             },
             "summary": {
-              "en": "Included by Adopted policy measure, Fiscal, tax, budget, subsidy, or tariff measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program, budget_tax_measure, regulatory_parameter_change.",
-              "ru": "На презентации отмечена необходимость внедрения новой прозрачной системы предоставления в аренду 329 естественных водоемов и водохранилищ, а также прилегающих к ним 163 тысяч гектаров площадей, гарантированного водоснабжения интенсивных рыбоводческих и племенных хозяйств. Будут внедрены механизмы выделения кредитов рыбоводческим хозяйствам, а также частичного покрытия процентных расходов по кредитам в национальной и иностранной валюте.",
-              "uz": "Балиқчилик хўжаликларига кредитлар ажратиш, миллий ва хорижий валютадаги кредитлар бўйича фоиз харажатларини қисман қоплаш механизмлари жорий этилади. Келгуси йилдан тоғ олди ҳудудларида йилига форель ва осётр балиғи етиштириш қувватларини яратиш режалаштирилган."
+              "en": "Included by Adopted policy measure, Fiscal, tax, budget, subsidy, or tariff measure with hard reform signal(s): adopted_measure; source evidence: official_policy_announcement, implementation_program, budget_tax_measure, regulatory_parameter_change."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9298",
@@ -6225,10 +6102,6 @@
               "en": "Proposals to improve efficiency of Tashkent Metro reviewed",
               "ru": "Рассмотрены предложения по повышению эффективности работы Ташкентского метрополитена",
               "uz": "Тошкент метрополитени фаолияти самарадорлигини ошириш бўйича таклифлар кўриб чиқилди"
-            },
-            "summary": {
-              "ru": "В этих целях до 2030 года поставлена задача довести суточный пассажиропоток в метрополитене до 1,8 миллиона человек, увеличить количество станций до 79 и протяженность линий до 103 километров. В частности, в 2026-2028 годах будут приняты меры по повышению качества обслуживания и модернизации технической базы объектов гражданской защиты.",
-              "uz": "Йўловчилар хавфсизлигини кучайтириш мақсадида “Шаҳристон” метро бекати платформаларида синов тариқасида ойнали ҳимоя тўсиқларини ўрнатиш таклиф этилди. Хусусан, “Мингўрик – Чилонзор буюм бозори” метрополитен линияси бўйича лойиҳа баҳолаш ҳужжатларини ишлаб чиқиш режалаштирилган."
             },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9201",
@@ -6439,10 +6312,6 @@
               "en": "Financing and subsidy plans for the agricultural sector reviewed",
               "ru": "Рассмотрены планы финансирования и субсидирования аграрного сектора",
               "uz": "Қишлоқ хўжалигини молиялаштириш ва аграр соҳани субсидиялаш режалари кўриб чиқилди"
-            },
-            "summary": {
-              "ru": "В этой связи рассмотрены новые механизмы поддержки. В частности, предложено в 2026 году выделить дополнительно 5 триллионов сумов на агротехнические мероприятия, включая расходы на плёнку и шланги.",
-              "uz": "Жумладан, 2026 йилда агротехник тадбирлар, шу жумладан пленка ва эгилувчан қувурлар учун қўшимча 5 триллион сўм ажратиш таклиф қилинди. Шу муносабат билан, фермерлар орасида “интизомли бўлиш – арзон кредит” моделини шакллантириш учун “А” кредит рейтингига эга хўжаликларга 2 фоизга, “B” тоифадагиларга 1 фоизга пасайтирилган ставкада кредит ажратиш ва шу орқали интизомли фермерларнинг кредит юкини камайтириш таклиф қилинди."
             },
             "source_url": {
               "en": "https://gov.uz/en/news/view/109178",
@@ -6886,10 +6755,6 @@
               "ru": "Обсуждены вопросы дальнейшего развития системы здравоохранения",
               "uz": "Соғлиқни сақлаш тизимини янада ривожлантириш масалалари муҳокама қилинди"
             },
-            "summary": {
-              "ru": "Вместе с тем будет усилен контроль качества за соблюдением медицинскими организациями требований и условий лицензии, будет налажен дистанционный контроль через электронную информационную систему. В частности, планируется выделить 200 миллионов долларов льготных кредитных ресурсов для открытия новых клиник в отдаленных регионах, предоставить по 10 миллионов долларов сроком до 10 лет на каждый проект, а также применять компенсационный механизм к 50 процентам базовой ставки.",
-              "uz": "Шу билан бирга, тиббиёт ташкилотларининг лицензия талаб ва шартларига риоя қилиниши бўйича сифат назорати кучайтирилиб, электрон ахборот тизимида масофавий баҳолаб бориш орқали назорат қилиш йўлга қўйилади. Жумладан, олис ҳудудларда янги клиникалар очиш учун 200 миллион АҚШ долларлик имтиёзли кредит ресурси ажратилиши, ҳар бир лойиҳа учун 10 йилгача муддатга 10 миллион АҚШ доллардан кредит бериш, асосий ставканинг 50 фоиз қисми учун компенсация механизмини қўллаш назарда тутилмоқда."
-            },
             "source_url": {
               "en": "https://president.uz/en/lists/view/9164",
               "ru": "https://president.uz/ru/lists/view/9164",
@@ -7124,10 +6989,6 @@
               "en": "Progress and priorities in housing construction and urbanization reviewed",
               "ru": "Обсуждены проводимая работа и приоритетные задачи в сфере жилищного строительства и урбанизации",
               "uz": "Уй-жой қурилиши ва урбанизация соҳасидаги ишлар ҳамда устувор вазифалар муҳокама қилинди"
-            },
-            "summary": {
-              "ru": "В связи с этим поставлена ​​задача перейти в течение трех месяцев к системе, которая будет отвечать на заявки по приватизации земли в режиме онлайн в течение 5-10 минут без участия человека. В этой связи хокиму каждой области поручено в течение двух месяцев разработать комплексные программы реализации утвержденных генеральных планов областных и районных центров.",
-              "uz": "Лекин ер ва кредит каби асосий масалалар ҳал этилган бўлса-да, тадбиркорлар қурилишни бошлаш босқичида ҳалигача турли тўсиқларга дуч келмоқда, бу жараёнлар ойлаб-йиллаб чўзилмоқда. Шу муносабат билан уч ой ичида ерларни хусусийлаштириш бўйича аризаларга инсон омилисиз, 5-10 дақиқа ичида онлайн жавоб берадиган тизимга ўтиш вазифаси қўйилди."
             },
             "source_url": {
               "en": "https://gov.uz/en/news/view/153724",
