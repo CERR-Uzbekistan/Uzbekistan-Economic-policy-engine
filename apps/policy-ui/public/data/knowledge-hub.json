@@ -1,6 +1,6 @@
 {
   "schema_version": "knowledge-hub-reform-tracker.v1",
-  "generated_at": "2026-12-21T09:28:04.890Z",
+  "generated_at": "2026-12-22T09:25:18.648Z",
   "generated_by": "scripts/knowledge-hub/generate-source-fetch-artifact.mjs",
   "extraction_mode": "configured-source-fetch",
   "extraction_mode_label": "Configured source fetch",
@@ -307,7 +307,7 @@
       "candidate_count": 12,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-21T09:28:04.890Z"
+      "fetched_at": "2026-12-22T09:25:18.648Z"
     },
     {
       "id": "president-reform-news",
@@ -319,7 +319,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-21T09:28:04.890Z",
+      "fetched_at": "2026-12-22T09:25:18.648Z",
       "error": "Error: Failed to fetch https://president.uz/en/lists/news: HTTP 403"
     },
     {
@@ -332,7 +332,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-21T09:28:04.890Z",
+      "fetched_at": "2026-12-22T09:25:18.648Z",
       "error": "Error: Failed to fetch https://president.uz/en/lists/view/9164: HTTP 403"
     },
     {
@@ -345,7 +345,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-21T09:28:04.890Z",
+      "fetched_at": "2026-12-22T09:25:18.648Z",
       "error": "Error: Failed to fetch https://gov.uz/en/news/view/153724: HTTP 403"
     },
     {
@@ -358,7 +358,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-21T09:28:04.890Z",
+      "fetched_at": "2026-12-22T09:25:18.648Z",
       "error": "Error: Failed to fetch https://gov.uz/en/news/view/109178: HTTP 403"
     },
     {
@@ -371,7 +371,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-21T09:28:04.890Z",
+      "fetched_at": "2026-12-22T09:25:18.648Z",
       "error": "Error: Failed to fetch https://gov.uz/en/news/news: HTTP 403"
     },
     {
@@ -384,7 +384,7 @@
       "candidate_count": 0,
       "excluded_count": 376,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-21T09:28:04.890Z"
+      "fetched_at": "2026-12-22T09:25:18.648Z"
     },
     {
       "id": "customs-committee-news",
@@ -396,7 +396,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-21T09:28:04.890Z"
+      "fetched_at": "2026-12-22T09:25:18.648Z"
     },
     {
       "id": "mef-policy-news",
@@ -408,7 +408,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-21T09:28:04.890Z",
+      "fetched_at": "2026-12-22T09:25:18.648Z",
       "error": "Error: Failed to fetch https://gov.uz/en/imv/news/news: HTTP 403"
     },
     {
@@ -421,7 +421,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-21T09:28:04.890Z",
+      "fetched_at": "2026-12-22T09:25:18.648Z",
       "error": "Error: Failed to fetch https://gov.uz/en/soliq/news/news: HTTP 403"
     },
     {
@@ -434,7 +434,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-21T09:28:04.890Z",
+      "fetched_at": "2026-12-22T09:25:18.648Z",
       "error": "Error: Failed to fetch https://gov.uz/en/minenergy/news/news: HTTP 403"
     },
     {
@@ -447,7 +447,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-21T09:28:04.890Z",
+      "fetched_at": "2026-12-22T09:25:18.648Z",
       "error": "Error: Failed to fetch https://gov.uz/en/miit/news/news: HTTP 403"
     },
     {
@@ -460,24 +460,24 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-21T09:28:04.890Z",
+      "fetched_at": "2026-12-22T09:25:18.648Z",
       "error": "Error: Failed to fetch https://gov.uz/en/adliya/news/news: HTTP 403"
     }
   ],
   "reform_packages": [
     {
-      "package_id": "pkg-customs-clearance-digitalization-2026-12-15",
+      "package_id": "pkg-customs-clearance-digitalization-2026-12-18",
       "title": "Risk-based customs clearance and electronic declaration reform",
       "policy_area": "Trade facilitation and customs digitalization",
       "reform_category": "trade_customs",
-      "current_stage": "Rules amended",
-      "current_stage_date": "2026-12-15",
+      "current_stage": "Multiple changes published",
+      "current_stage_date": "2026-12-18",
       "next_milestone": "No future milestone published in verified source",
-      "next_milestone_date": "2026-12-15",
+      "next_milestone_date": "2026-12-18",
       "responsible_institutions": [
         "National Database of Legislation of the Republic of Uzbekistan (Lex.uz)"
       ],
-      "legal_basis": "Verified official source event: 680-сон 15.12.2026. Bojxona maʼmuriyatchiligi va tashqi savdo tartibotlari yanada soddalashtirilishi munosabati bilan Vazirlar Mahkamasining 2025-yil 6-noyabrdagi 700-son qarori bilan tasdiqlangan Bojxona auditini oʻtkazish tartibi toʻgʻrisidagi nizomga oʻzgartirish kiritish haqida.",
+      "legal_basis": "Verified official source events: 680-сон 15.12.2026. Bojxona maʼmuriyatchiligi va tashqi savdo tartibotlari yanada soddalashtirilishi munosabati bilan Vazirlar Mahkamasining 2025-yil 6-noyabrdagi 700-son qarori bilan tasdiqlangan Bojxona auditini oʻtkazish tartibi toʻgʻrisidagi nizomga oʻzgartirish kiritish haqida; PQ-429-сон 18.12.2026. Fargʻona viloyatida “Oʻzbekiston-Turkiya” maxsus sanoat zonasini tashkil etish chora-tadbirlari toʻgʻrisida.",
       "official_basis": "National Database of Legislation of the Republic of Uzbekistan (Lex.uz)",
       "short_summary": "Customs clearance, declaration, and border-process measures are updated.",
       "parameters_or_amounts": [
@@ -485,7 +485,7 @@
         "Clearance and declaration processes are updated."
       ],
       "source_confidence": "high",
-      "why_tracked": "The package is assembled from 1 verified official source event with legal, fiscal, regulatory, parameter, or implementation evidence accepted by the intake rulebook.",
+      "why_tracked": "The package is assembled from 2 verified official source events with legal, fiscal, regulatory, parameter, or implementation evidence accepted by the intake rulebook.",
       "model_relevance": [
         "Trade flows",
         "Import costs",
@@ -499,6 +499,11 @@
       "measure_tracks": [
         {
           "id": "customs-clearance-digitalization-measure-1",
+          "label": "Customs and trade-facilitation procedures were updated",
+          "status": "source verified"
+        },
+        {
+          "id": "customs-clearance-digitalization-measure-2",
           "label": "Customs and trade-facilitation procedures were updated",
           "status": "source verified"
         }
@@ -795,6 +800,21 @@
           "evidence_type": "official_policy_announcement",
           "source_event_ids": [
             "source-event-2026-12-15-680-15-12-2026-bojxona-ma-muriyatchiligi-va-tashqi-savdo-tartibotlari"
+          ],
+          "confidence": "high"
+        },
+        {
+          "id": "customs-clearance-digitalization-instructions_issued-2026-12-18",
+          "label": "official measure recorded",
+          "date": "2026-12-18",
+          "date_precision": "day",
+          "event_type": "instructions_issued",
+          "responsible_institutions": [
+            "National Database of Legislation of the Republic of Uzbekistan (Lex.uz)"
+          ],
+          "evidence_type": "official_policy_announcement",
+          "source_event_ids": [
+            "source-event-2026-12-18-pq-429-18-12-2026-farg-ona-viloyatida-o-zbekiston-turkiya-maxsus-sano"
           ],
           "confidence": "high"
         }
@@ -1342,31 +1362,59 @@
               "uz": "verified"
             }
           }
+        },
+        {
+          "id": "source-event-2026-12-18-pq-429-18-12-2026-farg-ona-viloyatida-o-zbekiston-turkiya-maxsus-sano",
+          "title": "PQ-429-сон 18.12.2026. Fargʻona viloyatida “Oʻzbekiston-Turkiya” maxsus sanoat zonasini tashkil etish chora-tadbirlari toʻgʻrisida",
+          "source_institution": "National Database of Legislation of the Republic of Uzbekistan (Lex.uz)",
+          "source_url": "https://lex.uz/uz/docs/-8672953",
+          "source_published_at": "2026-12-18",
+          "evidence_type": "official_policy_announcement",
+          "event_type": "instructions_issued",
+          "summary": "Included by Legal or regulatory change, Adopted policy measure, Trade or customs modernization with hard reform signal(s): legal_or_policy_instrument, adopted_measure; source evidence: legal_text, official_policy_announcement, implementation_program.",
+          "source_url_status": "verified",
+          "extracted_at": "2026-12-22T09:25:18.648Z",
+          "localized": {
+            "title": {
+              "uz": "PQ-429-сон 18.12.2026. Fargʻona viloyatida “Oʻzbekiston-Turkiya” maxsus sanoat zonasini tashkil etish chora-tadbirlari toʻgʻrisida"
+            },
+            "summary": {
+              "uz": "Included by Legal or regulatory change, Adopted policy measure, Trade or customs modernization with hard reform signal(s): legal_or_policy_instrument, adopted_measure; source evidence: legal_text, official_policy_announcement, implementation_program."
+            },
+            "source_url": {
+              "ru": "https://lex.uz/ru/docs/-8672953",
+              "uz": "https://lex.uz/uz/docs/-8672953"
+            },
+            "source_url_status": {
+              "ru": "verified",
+              "uz": "verified"
+            }
+          }
         }
       ],
       "caveat": "Automatic official-source tracker entry assembled from verified source events. It is not an official legal registry and does not assert legal force beyond the cited official sources.",
       "digest": {
         "changed": "Customs and trade-facilitation procedures are updated.",
         "applies_to": "Trade facilitation and customs digitalization",
-        "effective_status": "Rules amended (2026-12-15)",
-        "document": "680-сон 15.12.2026. Bojxona maʼmuriyatchiligi va tashqi savdo tartibotlari yanada soddalashtirilishi munosabati bilan Vazirlar Mahkamasining 2025-yil 6-noyabrdagi 700-son qarori bilan tasdiqlangan Bojxona auditini oʻtkazish tartibi toʻgʻrisidagi nizomga oʻzgartirish kiritish haqida"
+        "effective_status": "Multiple changes published (2026-12-18)",
+        "document": "PQ-429-сон 18.12.2026. Fargʻona viloyatida “Oʻzbekiston-Turkiya” maxsus sanoat zonasini tashkil etish chora-tadbirlari toʻgʻrisida"
       },
       "localized": {
         "title": {
-          "uz": "680-сон 15.12.2026. Bojxona maʼmuriyatchiligi va tashqi savdo tartibotlari yanada soddalashtirilishi munosabati bilan Vazirlar Mahkamasining 2025-yil 6-noyabrdagi 700-son qarori bilan tasdiqlangan Bojxona auditini oʻtkazish tartibi toʻgʻrisidagi nizomga oʻzgartirish kiritish haqida"
+          "uz": "PQ-429-сон 18.12.2026. Fargʻona viloyatida “Oʻzbekiston-Turkiya” maxsus sanoat zonasini tashkil etish chora-tadbirlari toʻgʻrisida"
         },
         "short_summary": {
-          "uz": "Included by Legal or regulatory change, Trade or customs modernization with hard reform signal(s): legal_or_policy_instrument, adopted_measure; source evidence: legal_text, official_policy_announcement, implementation_program."
+          "uz": "Included by Legal or regulatory change, Adopted policy measure, Trade or customs modernization with hard reform signal(s): legal_or_policy_instrument, adopted_measure; source evidence: legal_text, official_policy_announcement, implementation_program."
         },
         "parameters_or_amounts": {
           "uz": [
-            "Included by Legal or regulatory change, Trade or customs modernization with hard reform signal(s): legal_or_policy_instrument, adopted_measure; source evidence: legal_text, official_policy_announcement, implementation_program."
+            "Included by Legal or regulatory change, Adopted policy measure, Trade or customs modernization with hard reform signal(s): legal_or_policy_instrument, adopted_measure; source evidence: legal_text, official_policy_announcement, implementation_program."
           ]
         },
         "digest": {
           "uz": {
-            "changed": "Included by Legal or regulatory change, Trade or customs modernization with hard reform signal(s): legal_or_policy_instrument, adopted_measure; source evidence: legal_text, official_policy_announcement, implementation_program.",
-            "document": "680-сон 15.12.2026. Bojxona maʼmuriyatchiligi va tashqi savdo tartibotlari yanada soddalashtirilishi munosabati bilan Vazirlar Mahkamasining 2025-yil 6-noyabrdagi 700-son qarori bilan tasdiqlangan Bojxona auditini oʻtkazish tartibi toʻgʻrisidagi nizomga oʻzgartirish kiritish haqida"
+            "changed": "Included by Legal or regulatory change, Adopted policy measure, Trade or customs modernization with hard reform signal(s): legal_or_policy_instrument, adopted_measure; source evidence: legal_text, official_policy_announcement, implementation_program.",
+            "document": "PQ-429-сон 18.12.2026. Fargʻona viloyatida “Oʻzbekiston-Turkiya” maxsus sanoat zonasini tashkil etish chora-tadbirlari toʻgʻrisida"
           }
         }
       }
@@ -7060,7 +7108,7 @@
       "title": "Model routing notes for current reform packages",
       "summary": "Internal package-routing note retained for non-public workflow compatibility.",
       "package_ids": [
-        "pkg-customs-clearance-digitalization-2026-12-15",
+        "pkg-customs-clearance-digitalization-2026-12-18",
         "pkg-public-transport-system-2026-05-13",
         "pkg-pasture-dryland-use-incentives-2026-10-14"
       ],
@@ -7488,7 +7536,7 @@
     ],
     "package_links": [
       {
-        "package_id": "pkg-customs-clearance-digitalization-2026-12-15",
+        "package_id": "pkg-customs-clearance-digitalization-2026-12-18",
         "active_lenses": [
           {
             "model_id": "DFM",
