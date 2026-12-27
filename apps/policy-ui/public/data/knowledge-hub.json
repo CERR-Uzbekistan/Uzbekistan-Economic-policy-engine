@@ -1,6 +1,6 @@
 {
   "schema_version": "knowledge-hub-reform-tracker.v1",
-  "generated_at": "2026-12-25T09:23:03.566Z",
+  "generated_at": "2026-12-27T09:16:56.255Z",
   "generated_by": "scripts/knowledge-hub/generate-source-fetch-artifact.mjs",
   "extraction_mode": "configured-source-fetch",
   "extraction_mode_label": "Configured source fetch",
@@ -303,11 +303,12 @@
       "url": "https://lex.uz/uz/search/official?lang=4&pub_date=month",
       "parser": "lexuz-official-search",
       "fetch_url": "https://lex.uz/uz/search/official?lang=4&pub_date=month",
-      "ok": true,
-      "candidate_count": 11,
-      "excluded_count": 1,
+      "ok": false,
+      "candidate_count": 0,
+      "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-25T09:23:03.566Z"
+      "fetched_at": "2026-12-27T09:16:56.255Z",
+      "error": "TypeError: fetch failed"
     },
     {
       "id": "president-reform-news",
@@ -319,7 +320,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-25T09:23:03.566Z",
+      "fetched_at": "2026-12-27T09:16:56.255Z",
       "error": "Error: Failed to fetch https://president.uz/en/lists/news: HTTP 403"
     },
     {
@@ -332,7 +333,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-25T09:23:03.566Z",
+      "fetched_at": "2026-12-27T09:16:56.255Z",
       "error": "Error: Failed to fetch https://president.uz/en/lists/view/9164: HTTP 403"
     },
     {
@@ -345,7 +346,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-25T09:23:03.566Z",
+      "fetched_at": "2026-12-27T09:16:56.255Z",
       "error": "Error: Failed to fetch https://gov.uz/en/news/view/153724: HTTP 403"
     },
     {
@@ -358,7 +359,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-25T09:23:03.566Z",
+      "fetched_at": "2026-12-27T09:16:56.255Z",
       "error": "Error: Failed to fetch https://gov.uz/en/news/view/109178: HTTP 403"
     },
     {
@@ -371,7 +372,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-25T09:23:03.566Z",
+      "fetched_at": "2026-12-27T09:16:56.255Z",
       "error": "Error: Failed to fetch https://gov.uz/en/news/news: HTTP 403"
     },
     {
@@ -384,7 +385,7 @@
       "candidate_count": 0,
       "excluded_count": 376,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-25T09:23:03.566Z"
+      "fetched_at": "2026-12-27T09:16:56.255Z"
     },
     {
       "id": "customs-committee-news",
@@ -396,7 +397,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-25T09:23:03.566Z"
+      "fetched_at": "2026-12-27T09:16:56.255Z"
     },
     {
       "id": "mef-policy-news",
@@ -408,7 +409,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-25T09:23:03.566Z",
+      "fetched_at": "2026-12-27T09:16:56.255Z",
       "error": "Error: Failed to fetch https://gov.uz/en/imv/news/news: HTTP 403"
     },
     {
@@ -421,7 +422,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-25T09:23:03.566Z",
+      "fetched_at": "2026-12-27T09:16:56.255Z",
       "error": "Error: Failed to fetch https://gov.uz/en/soliq/news/news: HTTP 403"
     },
     {
@@ -434,7 +435,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-25T09:23:03.566Z",
+      "fetched_at": "2026-12-27T09:16:56.255Z",
       "error": "Error: Failed to fetch https://gov.uz/en/minenergy/news/news: HTTP 403"
     },
     {
@@ -447,7 +448,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-25T09:23:03.566Z",
+      "fetched_at": "2026-12-27T09:16:56.255Z",
       "error": "Error: Failed to fetch https://gov.uz/en/miit/news/news: HTTP 403"
     },
     {
@@ -460,7 +461,7 @@
       "candidate_count": 0,
       "excluded_count": 0,
       "link_invalid_count": 0,
-      "fetched_at": "2026-12-25T09:23:03.566Z",
+      "fetched_at": "2026-12-27T09:16:56.255Z",
       "error": "Error: Failed to fetch https://gov.uz/en/adliya/news/news: HTTP 403"
     }
   ],
